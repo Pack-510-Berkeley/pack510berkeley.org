@@ -340,29 +340,14 @@
     .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: var(--space-1);
       text-decoration: none;
       flex-shrink: 0;
-      font-family: var(--font-body);
-      font-weight: 600;
-      font-size: var(--text-sub);
-      line-height: 1.35;
-      color: var(--white);
-      white-space: nowrap;
     }
 
-    .brand-link:hover,
-    .brand-link:focus-visible {
-      color: var(--white);
-    }
-
-    .brand-dot {
-      color: var(--scout-gold);
-    }
-
-    .brand-city {
-      color: #CBD5E1;
-      font-weight: 500;
+    .brand-seal {
+      width: 44px;
+      height: 44px;
+      display: block;
     }
 
     .nav-toggle {
@@ -921,11 +906,14 @@
     }
 
     .council-note {
+      width: 100%;
+      max-width: none;
       margin-top: var(--space-3);
-      padding: var(--space-2) var(--space-3);
+      padding: var(--space-3);
       background-color: var(--white);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
       font-family: var(--font-body);
       font-weight: 500;
       font-size: var(--text-meta);
@@ -1102,7 +1090,10 @@
       background-color: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: var(--space-2);
+      padding: var(--space-3);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
       min-width: 0;
     }
 
@@ -1113,12 +1104,13 @@
       font-size: var(--text-body);
       line-height: 1.4;
       color: var(--scout-blue);
-      margin-bottom: var(--space-1);
+      margin-bottom: 0;
     }
 
     /* Treatment 5: Store addresses & hours */
     .shop-meta {
       margin: 0;
+      max-width: none;
       font-family: var(--font-body);
       font-weight: 500;
       font-size: var(--text-meta);
@@ -1126,8 +1118,15 @@
       color: var(--slate-muted);
     }
 
-    .shop-meta+.shop-meta {
-      margin-top: var(--space-1);
+    .shop-links {
+      margin: auto 0 0;
+      padding-top: var(--space-1);
+      max-width: none;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
+      color: var(--slate-muted);
     }
 
     .safety-list {
@@ -1396,9 +1395,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#home" class="brand-link" aria-label="Cub Scouts Pack 510, Berkeley, California, Home">
-        <span>Pack 510</span>
-        <span class="brand-dot" aria-hidden="true">&middot;</span>
-        <span class="brand-city">Berkeley</span>
+        <img src="assets/pack510-badge-112.png" alt="" width="44" height="44" decoding="async" class="brand-seal"
+          aria-hidden="true" />
       </a>
 
       <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
@@ -1457,8 +1455,8 @@
         </h1>
 
         <p class="hero-sub">
-          A parent-run pack in Berkeley, California, welcoming K&ndash;5 boys and girls. Established in 2026, we explore
-          the outdoors, serve our community, and build youth confidence together!
+          Welcoming K&ndash;5 boys and girls! Established in 2026, we are a parent-run pack exploring the outdoors,
+          serving our community, and building youth confidence together.
         </p>
 
         <div class="hero-actions">
@@ -1505,21 +1503,20 @@
           <h2 id="about-heading">Who We Are</h2>
           <div class="section-rule" aria-hidden="true"></div>
           <p>
-            Cub Scouts Pack 510 is a parent-run pack in Berkeley, California, welcoming K&ndash;5 boys and girls. Part
-            of the Herms District in the Golden Gate Area Council of Scouting America, we explore the outdoors, serve
-            our community, and build youth confidence together.
+            Established in 2026 with generous support from Berkeley&rsquo;s Pack 30 and Troop 510, Pack 510 is a new Cub
+            Scout pack in the Herms District of the Golden Gate Area Council of Scouting America.
           </p>
           <p>
-            Established in 2026, we are looking for curious kids ready to try new things and community-minded parents
-            excited to help shape Pack 510 together. Families are always welcome to visit a Tuesday meeting and try Cub
-            Scouts before registering.
+            We&rsquo;re looking for curious kids ready for new adventures and proactive parents excited to help shape
+            Pack 510 together. Families are always welcome to visit a Tuesday meeting and try Cub Scouts before
+            registering.
           </p>
         </div>
 
         <div class="auto-grid">
           <article class="card">
             <img src="assets/icon-hiking.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
-            <h3>Explore the Outdoors</h3>
+            <h3>Get Outdoors</h3>
             <p>
               Hands-on Cub Scouts Adventures, local East Bay hikes, and outdoor skills that spark curiosity and build
               youth confidence.
@@ -1528,7 +1525,7 @@
 
           <article class="card">
             <img src="assets/icon-calendar.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
-            <h3>Serve Our Community</h3>
+            <h3>Serve Communities</h3>
             <p>
               Monthly service projects and family outings that help kids care for Berkeley neighborhoods and learn by
               helping others.
@@ -1537,7 +1534,7 @@
 
           <article class="card">
             <img src="assets/icon-location.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
-            <h3>Build Confidence Together</h3>
+            <h3>Have Fun</h3>
             <p>
               A welcoming space where Berkeley families connect across schools and neighborhoods through games,
               teamwork, and awards.
@@ -1551,8 +1548,8 @@
               <div class="logistics-item">
                 <h3>When We Meet</h3>
                 <p>
-                  Every other Tuesday, 5:30 to 6:30 p.m. (holidays excluded), plus one monthly family outing or
-                  community service project.
+                  Every other Tuesday, 5:30 to 6:30 p.m. holidays excluded, plus one monthly family outing or service
+                  project.
                 </p>
               </div>
               <div class="logistics-item">
@@ -1569,7 +1566,7 @@
                 <img src="assets/east-bay-school.jpg"
                   alt="Red brick front entrance and steps of The East Bay School at 2340 Durant Ave in Berkeley, framed by golden autumn leaves"
                   width="650" height="370" loading="lazy" decoding="async" class="venue-photo" />
-                <figcaption class="venue-caption">The East Bay School entrance, 2340 Durant Ave</figcaption>
+                <figcaption class="venue-caption">The East Bay School entrance</figcaption>
               </figure>
             </div>
           </div>
@@ -1582,10 +1579,9 @@
             <div class="contact-card-body">
               <h3>Contact &amp; Pack Updates</h3>
               <p>
-                Questions about visiting a meeting or helping shape our founding year? Email our adult leaders at
-                <a href="mailto:leaders@pack510berkeley.org"><strong>leaders@pack510berkeley.org</strong></a>.
-                We will add you to our family email group (<strong>families@pack510berkeley.org</strong>) for meeting
-                reminders and outing details.
+                Questions about visiting a meeting or helping shape Pack 510? Email our adult leaders at
+                <a href="mailto:leaders@pack510berkeley.org"><strong>leaders@pack510berkeley.org</strong></a> and we
+                can add you to our family email group for meeting reminders and outing details.
               </p>
             </div>
           </div>
@@ -1607,8 +1603,7 @@
           <h2 id="calendar-heading">Pack 510 Calendar</h2>
           <div class="section-rule" aria-hidden="true"></div>
           <p>
-            View our upcoming den meetings, East Bay hikes, and community service events below. Select any event for
-            location details and packing checklists.
+            Select any event for location details and packing checklists.
           </p>
         </div>
 
@@ -1719,8 +1714,7 @@
                   rel="noopener noreferrer">GGAC Membership Support Form<span class="sr-only"> (opens in a new
                     tab)</span></a>,
                 then forward your approval code to District Executive Alyssa Padia at
-                <a href="mailto:Alyssa.Padia@scouting.org">Alyssa.Padia@scouting.org</a>
-                (<a href="tel:+19256746129">925-674-6129</a>).
+                <a href="mailto:Alyssa.Padia@scouting.org">Alyssa.Padia@scouting.org</a>.
               </p>
               <div class="step-cta">
                 <a href="https://airtable.com/appqEmIfPw4ghkA5G/pagzsTjkwdHLBqAtp/form" target="_blank"
@@ -1763,11 +1757,10 @@
             <ul class="shop-grid">
               <li class="shop-card">
                 <span class="shop-name">Piedmont Council Scout Store (#042)</span>
-                <p class="shop-meta">10 Highland Way (Piedmont Community Church campus), Piedmont, CA 94611</p>
-                <p class="shop-meta">
-                  <a href="tel:+15105474493">510-547-4493</a> &middot; Open Mon to Fri, 9:00 a.m. to 5:00 p.m.
-                </p>
-                <p class="shop-meta">
+                <p class="shop-meta">10 Highland Way (Piedmont Community Church), Piedmont, CA 94611</p>
+                <p class="shop-meta">Mon to Fri, 9:00 a.m. to 5:00 p.m.</p>
+                <p class="shop-links">
+                  <a href="tel:+15105474493">510-547-4493</a> &middot;
                   <a href="https://piedmontscouting.org/" target="_blank"
                     rel="noopener noreferrer">piedmontscouting.org<svg class="ext-icon" viewBox="0 0 16 16" fill="none"
                       stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -1780,24 +1773,25 @@
               <li class="shop-card">
                 <span class="shop-name">Pleasant Hill Scout Shop</span>
                 <p class="shop-meta">508 Contra Costa Blvd., Ste. K2, Pleasant Hill, CA 94523</p>
-                <p class="shop-meta">
-                  <a href="tel:+19256748500">925-674-8500</a> &middot; Mon to Fri 10:00 a.m. to 6:00 p.m.; Sat 10:30
-                  a.m. to 3:00 p.m.
+                <p class="shop-meta">Mon to Fri, 10:00 a.m. to 6:00 p.m.<br />Sat, 10:30 a.m. to 3:00 p.m.</p>
+                <p class="shop-links">
+                  <a href="tel:+19256748500">925-674-8500</a>
                 </p>
               </li>
 
               <li class="shop-card">
                 <span class="shop-name">Marin Council Scout Shop</span>
                 <p class="shop-meta">225 West End Ave, San Rafael, CA 94915</p>
-                <p class="shop-meta">
-                  <a href="tel:+14154541081">415-454-1081</a> &middot; Mon to Fri 9:30 a.m. to 4:30 p.m.
+                <p class="shop-meta">Mon to Fri, 9:30 a.m. to 4:30 p.m.</p>
+                <p class="shop-links">
+                  <a href="tel:+14154541081">415-454-1081</a>
                 </p>
               </li>
 
               <li class="shop-card">
                 <span class="shop-name">Online Scout Shop</span>
                 <p class="shop-meta">Golden Gate Area Council official online store for uniforms and handbooks.</p>
-                <p class="shop-meta">
+                <p class="shop-links">
                   <a href="https://scoutshop.goldengatescouting.org" target="_blank"
                     rel="noopener noreferrer">scoutshop.goldengatescouting.org<svg class="ext-icon" viewBox="0 0 16 16"
                       fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"

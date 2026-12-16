@@ -27,9 +27,9 @@ Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1
     ├── apple-touch-icon.png                              # iOS home-screen icon (180x180 on solid #003F87, ~37 KB)
     ├── east-bay-school.jpg                               # Framed venue photo of The East Bay School entrance (650x370)
     ├── east-bay-hills.svg                                # Custom layered East Bay hills hero horizon divider
-    ├── icon-calendar.svg                                 # "Serve Our Community" pillar icon
-    ├── icon-location.svg                                 # "Build Confidence Together" pillar icon
-    ├── icon-hiking.svg                                   # "Explore the Outdoors" pillar icon
+    ├── icon-calendar.svg                                 # "Serve Communities" pillar icon
+    ├── icon-location.svg                                 # "Have Fun" pillar icon
+    ├── icon-hiking.svg                                   # "Get Outdoors" pillar icon
     ├── icon-mail.svg                                     # "Contact & Pack Updates" callout icon
     ├── icon-uniform.svg                                  # "Uniforms & Handbooks" card icon
     └── icon-safety.svg                                   # "Youth Safety & Adult Volunteers" card icon
@@ -53,7 +53,7 @@ Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1
 - **Strict Typography (2 Fonts, 5 Treatments):** Load strictly `Montserrat` (700/800) and `Inter` (400/500/600) with `Arial, sans-serif` fallback. Use only the five CSS tokens: `--text-display` (`h1`), `--text-section` (`h2` and hero location), `--text-sub` (`h3` and hero subtitle), `--text-body` (`p`/`li`, `max-width: 62ch`), and `--text-meta` (nav, buttons, council line, store details, footer).
 - **Calendar clarity:** Keep the embedded Pack 510 Google Calendar clean without a separate "Open in New Tab" button so it is never confused with the Golden Gate Area Council calendar (`scoutingevent.com/023`).
 - **Official Insignia Handling:** Never stretch, recolor, crop, or add drop shadows to the official Scouting America insignia inside `assets/pack510_workspace_banner_640x264_transparent.png` or `assets/pack510_avatar_2000px.png`.
-  - Note: The circular Pack 510 seal (`pack510-seal-288.png`) anchors the hero above the fold while the sticky header uses a clean typographic wordmark (`Pack 510 · Berkeley`) to avoid duplicating the emblem. `pack510_workspace_banner_640x264_transparent.png` remains unaltered for Open Graph / Twitter Card social link previews.
+  - Note: The circular Pack 510 seal anchors both the top-left header (`pack510-badge-112.png`, `44px`) and the hero centerpiece (`pack510-seal-288.png`, `112px`/`140px`). `pack510_workspace_banner_640x264_transparent.png` remains unaltered for Open Graph / Twitter Card social link previews.
   - Note: `pack510_avatar_2000px.png` (~2.9 MB) is the high-resolution master (edge-defringed and anti-aliased along the outer navy rim with all interior insignia untouched). Use the lightweight exports (`pack510-seal-288.png`, `pack510-badge-112.png`, `favicon-32x32.png`, `favicon-48x48.png`, `apple-touch-icon.png`) in `index.html` to keep initial page load fast.
 - **Accessibility (WCAG 2.1 AA/AAA):** Maintain the skip-to-content link (`.skip-link`), single `<h1>` with unbroken heading levels, high-contrast focus states (`:focus-visible`), `prefers-reduced-motion` support, screen-reader external-link text, and keyboard-accessible mobile navigation (`aria-expanded`, `Escape` closes menu and returns focus to `#nav-toggle`).
 
