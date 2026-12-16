@@ -1,0 +1,54 @@
+# Cub Scout Pack 510, Berkeley, California
+
+> Official website for Cub Scout Pack 510 in Berkeley, California (Golden Gate Area Council, Herms District, Scouting America). Pack 510 serves boys and girls in Kindergarten through 5th grade with hands-on Cub Scout Adventures, local East Bay hikes, community service, games, and award ceremonies.
+
+## Pack Overview
+
+- **Who We Serve:** Boys and girls in Kindergarten through 5th grade in Berkeley, California.
+- **Organization:** Cub Scout Pack 510, Herms District, Golden Gate Area Council, Scouting America.
+- **When We Meet:** Every other Tuesday, 5:30 to 6:30 p.m. (holidays excluded), plus one monthly family outing or community service project.
+- **Where We Meet:** The East Bay School, 2340 Durant Ave, Berkeley, CA.
+- **Try Before Registering:** Families are welcome to visit a Tuesday meeting and try Cub Scouts before registering.
+- **Annual Membership Fee:** $234 per Scout (covers national and council registration). Financial aid (Scouterships) is available through Golden Gate Area Council.
+- **Primary Contact:** Adult leaders at `leaders@pack510berkeley.org`.
+- **Family Updates:** Leaders add interested families to `families@pack510berkeley.org` for meeting reminders and outing details.
+
+## Website Sections
+
+- [Home & Pack Overview](https://pack510berkeley.org/#home): Introduction, quick facts, and primary links for prospective Berkeley families.
+- [Who We Are](https://pack510berkeley.org/#about): Meeting schedule, location at The East Bay School, activities, and pack leader contact details.
+- [Pack 510 Calendar](https://pack510berkeley.org/#calendar): Live embedded Google Calendar of upcoming den meetings, East Bay hikes, and community service projects.
+- [Join Pack 510](https://pack510berkeley.org/#join): Step-by-step guide to visiting a meeting, registering online, and applying for financial assistance.
+- [Uniforms & Handbooks](https://pack510berkeley.org/#uniforms): Grade-level uniform guidance and local Bay Area / online Scout Shop details.
+- [Youth Safety & Adult Volunteers](https://pack510berkeley.org/#safety): Annual family safety guide, Safeguarding Youth Training (SYT), California AB 506 requirements, and volunteer information.
+
+## Registration & Financial Aid
+
+- [Pack 510 BeAScout Registration Page](https://beascout.scouting.org/units/D6B7A4CF-0DB8-4BF8-AE3A-10EC640DDEC9): Official Scouting America online youth and adult leader application ($234 annual fee per Scout).
+- [GGAC Membership Support Form](https://airtable.com/appqEmIfPw4ghkA5G/pagzsTjkwdHLBqAtp/form): Golden Gate Area Council financial assistance (Scouterships) application for families needing support, especially when registering multiple Scouts. After applying, forward the approval code to District Executive Alyssa Padia at `Alyssa.Padia@scouting.org` (925-674-6129).
+
+## Calendars & Events
+
+- [Pack 510 Public Google Calendar](https://calendar.google.com/calendar/embed?src=scouts%40pack510berkeley.org&ctz=America%2FLos_Angeles): View upcoming Pack 510 meetings, hikes, and service events in Pacific Time.
+- [Subscribe to Pack 510 Calendar](https://calendar.google.com/calendar/render?cid=scouts%40pack510berkeley.org): Add the public Pack 510 calendar directly to Google Calendar.
+- [Golden Gate Area Council Calendar](https://scoutingevent.com/023): Council-wide events open to registered Scouting America families anytime.
+
+## Uniforms & Scout Shops
+
+Cub Scouts in Grades K to 4 wear the blue Field Uniform ("Class A") shirt and neckerchief. 5th graders (Arrow of Light) wear the tan Field Uniform shirt. Families are advised to buy the shirt slightly large so it lasts multiple years.
+
+- [Online Scout Shop](https://scoutshop.goldengatescouting.org): Golden Gate Area Council online store for uniforms and handbooks.
+- **Pleasant Hill Scout Shop:** 508 Contra Costa Blvd., Ste. K2, Pleasant Hill, CA 94523; 925-674-8500; Mon to Fri 10am to 6pm, Sat 10:30am to 3pm.
+- **Marin Council Scout Shop:** 225 West End Ave, San Rafael, CA 94915; 415-454-1081; Mon to Fri 9:30am to 4:30pm.
+
+## Youth Safety & Adult Volunteers
+
+- [How to Protect Your Children From Child Abuse: A Parent's Guide](https://www.scouting.org/training/youth/parents-guides/): Annual home safety review completed by parents with their child.
+- [My.Scouting Training Portal](https://my.scouting.org): Annual Safeguarding Youth Training (SYT) required for all registered adult leaders.
+- [California Scouting AB 506 Background Check Info](https://californiascouting.org/background-check-info): California AB 506 mandated reporter training and Live Scan fingerprinting requirements for registered adult volunteers.
+
+## Optional
+
+- **Public Information Policy:** This site publishes only public pack information. Youth names, personal parent contact details, and private links are never published.
+- **Volunteer Inquiries:** Parents interested in helping out can email `leaders@pack510berkeley.org`.
+
