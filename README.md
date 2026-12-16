@@ -1,6 +1,6 @@
-# Cub Scout Pack 510, Berkeley, California (`pack510berkeley.org`)
+# Cub Scouts Pack 510, Berkeley, California (`pack510berkeley.org`)
 
-Official static website for **Cub Scout Pack 510** in Berkeley, California (Golden Gate Area Council, Herms District, Est. 2026, Scouting America).
+Official static website for **Cub Scouts Pack 510**, a parent-run pack in Berkeley, California, welcoming K–5 boys and girls (Golden Gate Area Council, Herms District, Scouting America). Established in 2026, we explore the outdoors, serve our community, and build youth confidence together!
 
 Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1 AA accessible** single-page static site deployed directly via **Cloudflare Workers Static Assets** (`wrangler.jsonc`).
 
@@ -18,16 +18,18 @@ Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1
 ├── llms.txt            # AI crawler / LLM discovery summary (llmstxt.org standard)
 ├── README.md           # Context, editing guide, and agent instructions (this file)
 └── assets/
-    ├── pack510_workspace_banner_640x264_transparent.png  # Official header banner (640x264, solid #003F87 bg; do not modify)
-    ├── pack510_avatar_2000px.png                         # High-res Pack 510 circular badge master (2000x2000, defringed & anti-aliased)
-    ├── pack510-badge-112.png                             # Crisp 2x Retina footer badge export (112x112, ~24 KB)
+    ├── pack510_workspace_banner_640x264_transparent.png  # Official landscape banner (640x264, used for Open Graph/Twitter previews; do not modify)
+    ├── pack510_avatar_2000px.png                         # High-res Pack 510 circular seal master (2000x2000, defringed & anti-aliased)
+    ├── pack510-seal-288.png                              # Crisp 2x Retina hero brand seal export (288x288, displayed at 112px/140px)
+    ├── pack510-badge-112.png                             # Crisp 2x Retina footer seal export (112x112, ~24 KB)
     ├── favicon-32x32.png                                 # Browser tab favicon (32x32, ~2.8 KB)
     ├── favicon-48x48.png                                 # High-DPI / search favicon (48x48, ~5.6 KB)
     ├── apple-touch-icon.png                              # iOS home-screen icon (180x180 on solid #003F87, ~37 KB)
+    ├── east-bay-school.jpg                               # Framed venue photo of The East Bay School entrance (650x370)
     ├── east-bay-hills.svg                                # Custom layered East Bay hills hero horizon divider
-    ├── icon-calendar.svg                                 # "Active Community Service" pillar icon
-    ├── icon-location.svg                                 # "New Berkeley Communities" pillar icon
-    ├── icon-hiking.svg                                   # "East Bay Outdoors" pillar icon
+    ├── icon-calendar.svg                                 # "Serve Our Community" pillar icon
+    ├── icon-location.svg                                 # "Build Confidence Together" pillar icon
+    ├── icon-hiking.svg                                   # "Explore the Outdoors" pillar icon
     ├── icon-mail.svg                                     # "Contact & Pack Updates" callout icon
     ├── icon-uniform.svg                                  # "Uniforms & Handbooks" card icon
     └── icon-safety.svg                                   # "Youth Safety & Adult Volunteers" card icon
@@ -41,17 +43,18 @@ Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1
 - **Zero-build static site:** Keep all markup, styles, and minimal progressive-enhancement JavaScript cleanly organized in `index.html`. Do **not** introduce React, Vite, Tailwind build pipelines, or `npm` dependencies. The site must remain directly editable in GitHub's web editor and deploy automatically to Cloudflare Workers on push to `main`.
 - **Cloudflare deployment files:** Always preserve `wrangler.jsonc`, `.assetsignore`, `robots.txt`, `sitemap.xml`, and `llms.txt`. `.assetsignore` prevents `README.md`, `wrangler.jsonc`, and dotfiles from being served publicly while allowing `index.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, and `assets/`.
 - **Stable anchor IDs:** Preserve `#home`, `#calendar`, and `#join` (plus `#about`, `#uniforms`, and `#safety`) so external links and bookmarks never break.
-- **Analytics:** `index.html` includes the Google Tag Manager snippet (`GTM-WSPHMCFM`) in `<head>`.
+- **Analytics:** `index.html` uses the standard Google Tag Manager container bootstrap (`GTM-WSPHMCFM`, pushing `gtm.start` / `event: 'gtm.js'`) in `<head>` plus the `<noscript>` fallback iframe immediately after `<body>`.
 
 ### Brand, Design & Editorial Rules
 - **Layout & spacing system:** Mobile-first container (`max-width: 58rem` / `928px`), mathematically ratioed `8px` (`0.5rem`) spacing scale (`--space-1` through `--space-7`), flexible `repeat(auto-fit, minmax(min(100%, 260px), 1fr))` grids, `text-wrap: balance` on headings/subtitle, and `text-wrap: pretty` on body copy.
-- **No em dashes:** Never use em dashes (Unicode `U+2014` or HTML mdash entities) anywhere in titles, headings, body copy, metadata, or docs. Spell out `Berkeley, California` cleanly on its own line in the hero title, and render the council/district line (`Golden Gate Area Council · Herms District · Est. 2026`) as understated plain text (no pill or border).
+- **Terminology & core messaging:** Use **Cub Scouts** for the program and group as a whole (and **Cub Scouts Pack 510** for the pack name); reserve singular **Cub Scout** for one individual youth member. Keep core messaging centered on: *"Cub Scouts Pack 510 is a parent-run pack in Berkeley, California, welcoming K–5 boys and girls. Established in 2026, we explore the outdoors, serve our community, and build youth confidence together!"*
+- **No em dashes:** Never use em dashes (Unicode `U+2014` or HTML mdash entities) anywhere in titles, headings, body copy, metadata, or docs. Spell out `Berkeley, California` cleanly on its own line in the hero title, and render the council/district line (`Golden Gate Area Council · Herms District`) as understated plain text (no pill, border, or extra dates).
 - **Official Palette:** Cub Scout Blue `#003F87`, Deep Blue `#002D62`, Cub Scout Gold `#FCD116`, Crisp White `#FFFFFF`, Soft Surface `#F8FAFC`, Slate Charcoal `#1E293B`.
 - **Strict Typography (2 Fonts, 5 Treatments):** Load strictly `Montserrat` (700/800) and `Inter` (400/500/600) with `Arial, sans-serif` fallback. Use only the five CSS tokens: `--text-display` (`h1`), `--text-section` (`h2` and hero location), `--text-sub` (`h3` and hero subtitle), `--text-body` (`p`/`li`, `max-width: 62ch`), and `--text-meta` (nav, buttons, council line, store details, footer).
 - **Calendar clarity:** Keep the embedded Pack 510 Google Calendar clean without a separate "Open in New Tab" button so it is never confused with the Golden Gate Area Council calendar (`scoutingevent.com/023`).
-- **Official Insignia Handling:** Never stretch, recolor, crop, or modify the official Scouting America insignia inside `assets/pack510_workspace_banner_640x264_transparent.png` or `assets/pack510_avatar_2000px.png`.
-  - Note: Despite its filename, `pack510_workspace_banner_640x264_transparent.png` has an opaque `#003F87` background. Keep `.site-header` set to `#003F87` so the banner integrates seamlessly.
-  - Note: `pack510_avatar_2000px.png` (~2.9 MB) is the high-resolution master (edge-defringed and anti-aliased along the outer navy rim with all interior insignia untouched). Use the lightweight exports (`favicon-32x32.png`, `favicon-48x48.png`, `apple-touch-icon.png`, and `pack510-badge-112.png`) in `index.html` to keep initial page load fast.
+- **Official Insignia Handling:** Never stretch, recolor, crop, or add drop shadows to the official Scouting America insignia inside `assets/pack510_workspace_banner_640x264_transparent.png` or `assets/pack510_avatar_2000px.png`.
+  - Note: The circular Pack 510 seal (`pack510-seal-288.png`) anchors the hero above the fold while the sticky header uses a clean typographic wordmark (`Pack 510 · Berkeley`) to avoid duplicating the emblem. `pack510_workspace_banner_640x264_transparent.png` remains unaltered for Open Graph / Twitter Card social link previews.
+  - Note: `pack510_avatar_2000px.png` (~2.9 MB) is the high-resolution master (edge-defringed and anti-aliased along the outer navy rim with all interior insignia untouched). Use the lightweight exports (`pack510-seal-288.png`, `pack510-badge-112.png`, `favicon-32x32.png`, `favicon-48x48.png`, `apple-touch-icon.png`) in `index.html` to keep initial page load fast.
 - **Accessibility (WCAG 2.1 AA/AAA):** Maintain the skip-to-content link (`.skip-link`), single `<h1>` with unbroken heading levels, high-contrast focus states (`:focus-visible`), `prefers-reduced-motion` support, screen-reader external-link text, and keyboard-accessible mobile navigation (`aria-expanded`, `Escape` closes menu and returns focus to `#nav-toggle`).
 
 ### Content & Privacy Policy

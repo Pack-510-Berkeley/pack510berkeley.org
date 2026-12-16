@@ -5,17 +5,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Google Tag / Analytics -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSPHMCFM"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-  </script>
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-WSPHMCFM');</script>
+  <!-- End Google Tag Manager -->
 
-  <title>Cub Scout Pack 510 | Berkeley, California</title>
+  <title>Cub Scouts Pack 510 | Berkeley, California</title>
   <meta name="description"
-    content="Cub Scout Pack 510 in Berkeley, California (Est. 2026). A welcoming, parent-run pack for K to 5 kids of all genders exploring the East Bay outdoors, serving others, and building community." />
+    content="Cub Scouts Pack 510 is a parent-run pack in Berkeley, California, welcoming K–5 boys and girls. Established in 2026, we explore the outdoors, serve our community, and build youth confidence together." />
   <meta name="theme-color" content="#003F87" />
   <link rel="canonical" href="https://pack510berkeley.org/" />
 
@@ -23,21 +26,21 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://pack510berkeley.org/" />
-  <meta property="og:site_name" content="Cub Scout Pack 510, Berkeley, California" />
-  <meta property="og:title" content="Cub Scout Pack 510 | Berkeley, California" />
+  <meta property="og:site_name" content="Cub Scouts Pack 510, Berkeley, California" />
+  <meta property="og:title" content="Cub Scouts Pack 510 | Berkeley, California" />
   <meta property="og:description"
-    content="Established in 2026, Pack 510 is a welcoming, parent-run Berkeley Cub Scout pack for K to 5 kids of all genders. Visit a Tuesday meeting before registering." />
+    content="Cub Scouts Pack 510 is a parent-run pack in Berkeley, California, welcoming K–5 boys and girls. Established in 2026, we explore the outdoors, serve our community, and build youth confidence together!" />
   <meta property="og:image"
     content="https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png" />
   <meta property="og:image:width" content="640" />
   <meta property="og:image:height" content="264" />
-  <meta property="og:image:alt" content="Cub Scout Pack 510, Berkeley, California official banner" />
+  <meta property="og:image:alt" content="Cub Scouts Pack 510, Berkeley, California official banner" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Cub Scout Pack 510 | Berkeley, California" />
+  <meta name="twitter:title" content="Cub Scouts Pack 510 | Berkeley, California" />
   <meta name="twitter:description"
-    content="Established in 2026, Cub Scout Pack 510 welcomes K to 5 families in Berkeley, California for East Bay outdoor adventure, service, and community." />
+    content="Cub Scouts Pack 510 is a parent-run pack in Berkeley, California, welcoming K–5 boys and girls. Established in 2026, we explore the outdoors, serve our community, and build youth confidence together!" />
   <meta name="twitter:image"
     content="https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png" />
 
@@ -62,13 +65,13 @@
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Cub Scout Pack 510, Berkeley, California",
+      "name": "Cub Scouts Pack 510, Berkeley, California",
       "alternateName": "Pack 510 Berkeley",
       "foundingDate": "2026",
       "url": "https://pack510berkeley.org/",
       "logo": "https://pack510berkeley.org/assets/pack510_avatar_2000px.png",
       "image": "https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png",
-      "description": "Established in 2026, Cub Scout Pack 510 is a welcoming, parent-run pack serving kids of all genders in Kindergarten through 5th grade in Berkeley, California. Part of the Herms District in the Golden Gate Area Council of Scouting America.",
+      "description": "Cub Scouts Pack 510 is a parent-run pack in Berkeley, California, welcoming K–5 boys and girls. Established in 2026, we explore the outdoors, serve our community, and build youth confidence together. Part of the Herms District in the Golden Gate Area Council of Scouting America.",
       "email": "mailto:leaders@pack510berkeley.org",
       "areaServed": {
         "@type": "City",
@@ -330,7 +333,8 @@
       justify-content: space-between;
       gap: var(--space-2);
       min-height: var(--header-height);
-      padding: var(--space-1) 0;
+      padding-top: var(--space-1);
+      padding-bottom: var(--space-1);
     }
 
     .brand-link {
@@ -339,20 +343,26 @@
       gap: var(--space-1);
       text-decoration: none;
       flex-shrink: 0;
-    }
-
-    .brand-logo {
-      height: 44px;
-      width: auto;
-      display: block;
-    }
-
-    .brand-text-fallback {
-      font-family: var(--font-display);
-      font-weight: 700;
+      font-family: var(--font-body);
+      font-weight: 600;
       font-size: var(--text-sub);
       line-height: 1.35;
       color: var(--white);
+      white-space: nowrap;
+    }
+
+    .brand-link:hover,
+    .brand-link:focus-visible {
+      color: var(--white);
+    }
+
+    .brand-dot {
+      color: var(--scout-gold);
+    }
+
+    .brand-city {
+      color: #CBD5E1;
+      font-weight: 500;
     }
 
     .nav-toggle {
@@ -560,17 +570,16 @@
     }
 
     /* =========================================================
-       HERO SECTION (Generous Vertical Breathing Room)
-       Mobile vertical padding: 4rem | Desktop: 6rem (--space-7)
+       HERO SECTION (Anchored by Official Pack 510 Brand Seal)
        ========================================================= */
     .hero {
       position: relative;
       overflow: hidden;
       background:
-        radial-gradient(ellipse 75% 55% at 50% 0%, rgba(252, 209, 22, 0.12) 0%, rgba(252, 209, 22, 0) 68%),
+        radial-gradient(circle at 50% 18%, rgba(252, 209, 22, 0.14) 0%, rgba(252, 209, 22, 0) 42%),
         linear-gradient(180deg, var(--scout-blue) 0%, #003575 56%, var(--scout-blue-dark) 100%);
       color: var(--white);
-      padding: 4rem 0 calc(4rem + 56px);
+      padding: var(--space-5) 0 calc(var(--space-5) + 56px);
       text-align: center;
       scroll-margin-top: var(--header-height);
     }
@@ -583,6 +592,14 @@
       align-items: center;
     }
 
+    /* Official Pack 510 Seal (no drop shadow or visual alteration) */
+    .hero-seal {
+      width: 112px;
+      height: 112px;
+      display: block;
+      margin: 0 auto var(--space-3);
+    }
+
     /* Understated plain-text council/district line (Treatment 5, no pill/box) */
     .hero-council {
       font-family: var(--font-body);
@@ -591,7 +608,7 @@
       line-height: 1.4;
       text-wrap: balance;
       color: #CBD5E1;
-      margin: 0 0 var(--space-3);
+      margin: 0 0 var(--space-2);
       max-width: none;
     }
 
@@ -745,7 +762,7 @@
       margin-bottom: var(--space-1);
     }
 
-    /* Logistics & Contact Block */
+    /* Logistics & Venue Card */
     .logistics-card {
       margin-top: var(--space-4);
       background-color: var(--surface);
@@ -756,7 +773,13 @@
 
     .logistics-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      grid-template-columns: 1fr;
+    }
+
+    .logistics-details {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
     }
 
     .logistics-item {
@@ -775,6 +798,37 @@
     .logistics-item address {
       font-style: normal;
       margin: 0;
+    }
+
+    .logistics-venue {
+      padding: 0 var(--space-3) var(--space-3);
+      display: flex;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .venue-figure {
+      margin: 0;
+      width: 100%;
+    }
+
+    .venue-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 650 / 370;
+      object-fit: cover;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .venue-caption {
+      margin-top: var(--space-1);
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
+      color: var(--slate-muted);
     }
 
     .contact-card {
@@ -1221,10 +1275,6 @@
     }
 
     @media (min-width: 768px) {
-      .brand-logo {
-        height: 48px;
-      }
-
       .nav-toggle {
         display: none;
       }
@@ -1248,7 +1298,12 @@
       }
 
       .hero {
-        padding: var(--space-7) 0 calc(var(--space-7) + 88px);
+        padding: var(--space-6) 0 calc(var(--space-6) + 88px);
+      }
+
+      .hero-seal {
+        width: 140px;
+        height: 140px;
       }
 
       .hero-hills {
@@ -1275,8 +1330,12 @@
         padding: var(--space-4);
       }
 
-      .logistics-item+.logistics-item {
-        border-top: 0;
+      .logistics-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+
+      .logistics-venue {
+        padding: var(--space-4);
         border-left: 1px solid var(--border);
       }
 
@@ -1324,6 +1383,11 @@
 
 <body>
 
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WSPHMCFM" height="0" width="0"
+      style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- =========================================================
@@ -1331,13 +1395,10 @@
        ========================================================= -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand-link" aria-label="Cub Scout Pack 510, Berkeley, California, Home">
-        <img src="assets/pack510_workspace_banner_640x264_transparent.png"
-          alt="Cub Scout Pack 510, Berkeley, California" width="640" height="264" class="brand-logo" decoding="async"
-          onerror="this.style.display='none'; document.getElementById('brand-fallback').style.display='inline';" />
-        <span id="brand-fallback" class="brand-text-fallback" style="display: none;">
-          Cub Scout Pack 510 &middot; Berkeley, California
-        </span>
+      <a href="#home" class="brand-link" aria-label="Cub Scouts Pack 510, Berkeley, California, Home">
+        <span>Pack 510</span>
+        <span class="brand-dot" aria-hidden="true">&middot;</span>
+        <span class="brand-city">Berkeley</span>
       </a>
 
       <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
@@ -1385,16 +1446,19 @@
          ========================================================= -->
     <section id="home" class="hero" aria-labelledby="hero-heading">
       <div class="container hero-inner">
-        <p class="hero-council">Golden Gate Area Council &middot; Herms District &middot; Est.&nbsp;2026</p>
+        <img src="assets/pack510-seal-288.png" alt="Cub Scouts Pack 510, Berkeley, California official seal" width="140"
+          height="140" fetchpriority="high" decoding="async" class="hero-seal" />
+
+        <p class="hero-council">Golden Gate Area Council &middot; Herms District</p>
 
         <h1 id="hero-heading" class="hero-title">
-          Cub Scout Pack&nbsp;510
+          Cub Scouts Pack&nbsp;510
           <span class="hero-location">Berkeley, California</span>
         </h1>
 
         <p class="hero-sub">
-          A welcoming, parent-run Berkeley Cub Scout pack giving K to 5 kids of all genders a safe space to explore the
-          East Bay, build confidence, and serve others.
+          A parent-run pack in Berkeley, California, welcoming K&ndash;5 boys and girls. Established in 2026, we explore
+          the outdoors, serve our community, and build youth confidence together!
         </p>
 
         <div class="hero-actions">
@@ -1411,7 +1475,7 @@
         <ul class="hero-facts" aria-label="Pack 510 at a glance">
           <li>
             <span class="hero-fact-label">Who</span>
-            <span>All genders, Grades K to 5</span>
+            <span>K&ndash;5 boys and girls</span>
           </li>
           <li>
             <span class="hero-fact-label">When</span>
@@ -1441,30 +1505,30 @@
           <h2 id="about-heading">Who We Are</h2>
           <div class="section-rule" aria-hidden="true"></div>
           <p>
-            Established in 2026, Cub Scout Pack 510 is a brand-new, parent-volunteer-run pack serving kids of all
-            genders in Kindergarten through 5th grade across Berkeley. We are part of the Herms District in the Golden
-            Gate Area Council of Scouting America.
+            Cub Scouts Pack 510 is a parent-run pack in Berkeley, California, welcoming K&ndash;5 boys and girls. Part
+            of the Herms District in the Golden Gate Area Council of Scouting America, we explore the outdoors, serve
+            our community, and build youth confidence together.
           </p>
           <p>
-            Because we are just getting started, we are looking for curious kids ready to try new things and bold,
-            community-minded adults excited to help shape Pack 510 in their own vision. Families are always welcome to
-            visit a Tuesday meeting and try Cub Scouts before registering.
+            Established in 2026, we are looking for curious kids ready to try new things and community-minded parents
+            excited to help shape Pack 510 together. Families are always welcome to visit a Tuesday meeting and try Cub
+            Scouts before registering.
           </p>
         </div>
 
         <div class="auto-grid">
           <article class="card">
             <img src="assets/icon-hiking.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
-            <h3>East Bay Outdoors</h3>
+            <h3>Explore the Outdoors</h3>
             <p>
-              Hands-on Cub Scout Adventures, local East Bay hikes, and outdoor skills that spark curiosity and
-              confidence.
+              Hands-on Cub Scouts Adventures, local East Bay hikes, and outdoor skills that spark curiosity and build
+              youth confidence.
             </p>
           </article>
 
           <article class="card">
             <img src="assets/icon-calendar.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
-            <h3>Active Community Service</h3>
+            <h3>Serve Our Community</h3>
             <p>
               Monthly service projects and family outings that help kids care for Berkeley neighborhoods and learn by
               helping others.
@@ -1473,9 +1537,9 @@
 
           <article class="card">
             <img src="assets/icon-location.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
-            <h3>New Berkeley Communities</h3>
+            <h3>Build Confidence Together</h3>
             <p>
-              A safe, friendly space where families from different schools and neighborhoods connect through games,
+              A welcoming space where Berkeley families connect across schools and neighborhoods through games,
               teamwork, and awards.
             </p>
           </article>
@@ -1483,20 +1547,30 @@
 
         <div class="logistics-card">
           <div class="logistics-grid">
-            <div class="logistics-item">
-              <h3>When We Meet</h3>
-              <p>
-                Every other Tuesday, 5:30 to 6:30 p.m. (holidays excluded), plus one monthly family outing or community
-                service project.
-              </p>
+            <div class="logistics-details">
+              <div class="logistics-item">
+                <h3>When We Meet</h3>
+                <p>
+                  Every other Tuesday, 5:30 to 6:30 p.m. (holidays excluded), plus one monthly family outing or
+                  community service project.
+                </p>
+              </div>
+              <div class="logistics-item">
+                <h3>Where We Meet</h3>
+                <address>
+                  <strong>The East Bay School</strong><br />
+                  2340 Durant Ave<br />
+                  Berkeley, CA
+                </address>
+              </div>
             </div>
-            <div class="logistics-item">
-              <h3>Where We Meet</h3>
-              <address>
-                <strong>The East Bay School</strong><br />
-                2340 Durant Ave<br />
-                Berkeley, CA
-              </address>
+            <div class="logistics-venue">
+              <figure class="venue-figure">
+                <img src="assets/east-bay-school.jpg"
+                  alt="Red brick front entrance and steps of The East Bay School at 2340 Durant Ave in Berkeley, framed by golden autumn leaves"
+                  width="650" height="370" loading="lazy" decoding="async" class="venue-photo" />
+                <figcaption class="venue-caption">The East Bay School entrance, 2340 Durant Ave</figcaption>
+              </figure>
             </div>
           </div>
         </div>
@@ -1548,7 +1622,7 @@
           </div>
           <iframe
             src="https://calendar.google.com/calendar/embed?src=scouts%40pack510berkeley.org&ctz=America%2FLos_Angeles"
-            title="Cub Scout Pack 510 Berkeley Public Calendar" loading="lazy"></iframe>
+            title="Cub Scouts Pack 510 Berkeley Public Calendar" loading="lazy"></iframe>
         </div>
 
         <p class="council-note">
@@ -1806,9 +1880,8 @@
       <img src="assets/pack510-badge-112.png" alt="" width="56" height="56" loading="lazy" decoding="async"
         class="footer-badge" aria-hidden="true" />
       <div>
-        <div class="footer-title">Cub Scout Pack 510, Berkeley, California</div>
-        <div class="footer-sub">Golden Gate Area Council &middot; Herms District &middot; Est. 2026 &middot; Scouting
-          America</div>
+        <div class="footer-title">Cub Scouts Pack 510, Berkeley, California</div>
+        <div class="footer-sub">Golden Gate Area Council &middot; Herms District &middot; Scouting America</div>
       </div>
 
       <nav aria-label="Footer navigation">
