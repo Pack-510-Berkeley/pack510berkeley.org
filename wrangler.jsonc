@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers Static Assets configuration for pack510berkeley.org
+  "name": "pack510berkeley",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "."
+  }
+}
