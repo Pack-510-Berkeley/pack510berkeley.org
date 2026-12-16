@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="eb-ridge-1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E56A8" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#002D62" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="eb-ridge-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#043A7D" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#00234E" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="eb-gold-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCD116" stop-opacity="0.06" />
+      <stop offset="30%" stop-color="#FCD116" stop-opacity="0.38" />
+      <stop offset="68%" stop-color="#FCD116" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#FCD116" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+  <!-- Luminous gold horizon rim tracing the distant Berkeley / Grizzly Peak ridgeline -->
+  <path d="M0,92 C210,48 410,66 640,42 C850,20 1070,56 1270,38 C1345,31 1400,36 1440,44 L1440,47 C1400,39 1345,34 1270,41 C1070,59 850,23 640,45 C410,69 210,51 0,95 Z" fill="url(#eb-gold-rim)" />
+  <!-- Far East Bay rolling ridge -->
+  <path d="M0,94 C210,50 410,68 640,44 C850,22 1070,58 1270,40 C1345,33 1400,38 1440,46 L1440,140 L0,140 Z" fill="url(#eb-ridge-1)" />
+  <!-- Mid foothill silhouette -->
+  <path d="M0,112 C230,84 460,96 710,82 C960,68 1190,98 1440,76 L1440,140 L0,140 Z" fill="url(#eb-ridge-2)" />
+  <!-- Clean foreground contour into crisp white page canvas -->
+  <path d="M0,126 C320,108 660,134 1020,118 C1200,110 1340,116 1440,112 L1440,140 L0,140 Z" fill="#FFFFFF" />
+</svg>
