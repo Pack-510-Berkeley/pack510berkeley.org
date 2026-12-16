@@ -1,11 +1,13 @@
 # Cub Scout Pack 510, Berkeley, California
 
-> Official website for Cub Scout Pack 510 in Berkeley, California (Golden Gate Area Council, Herms District, Scouting America). Pack 510 serves boys and girls in Kindergarten through 5th grade with hands-on Cub Scout Adventures, local East Bay hikes, community service, games, and award ceremonies.
+> Official website for Cub Scout Pack 510 in Berkeley, California (Golden Gate Area Council, Herms District, Est. 2026, Scouting America). Established in 2026, Pack 510 is a welcoming, parent-volunteer-run pack serving kids of all genders in Kindergarten through 5th grade, focused on exploring the East Bay outdoors, active community service, and meeting new communities across Berkeley.
 
 ## Pack Overview
 
-- **Who We Serve:** Boys and girls in Kindergarten through 5th grade in Berkeley, California.
+- **Who We Serve:** Kids of all genders in Kindergarten through 5th grade across Berkeley, California.
+- **Founding Year:** Established in 2026 as a brand-new, parent-volunteer-run pack welcoming curious kids and community-minded adults excited to help shape Pack 510.
 - **Organization:** Cub Scout Pack 510, Herms District, Golden Gate Area Council, Scouting America.
+- **Core Pillars:** Exploring the East Bay outdoors, active community service, and meeting new communities across Berkeley.
 - **When We Meet:** Every other Tuesday, 5:30 to 6:30 p.m. (holidays excluded), plus one monthly family outing or community service project.
 - **Where We Meet:** The East Bay School, 2340 Durant Ave, Berkeley, CA.
 - **Try Before Registering:** Families are welcome to visit a Tuesday meeting and try Cub Scouts before registering.
@@ -16,10 +18,10 @@
 ## Website Sections
 
 - [Home & Pack Overview](https://pack510berkeley.org/#home): Introduction, quick facts, and primary links for prospective Berkeley families.
-- [Who We Are](https://pack510berkeley.org/#about): Meeting schedule, location at The East Bay School, activities, and pack leader contact details.
-- [Pack 510 Calendar](https://pack510berkeley.org/#calendar): Live embedded Google Calendar of upcoming den meetings, East Bay hikes, and community service projects.
-- [Join Pack 510](https://pack510berkeley.org/#join): Step-by-step guide to visiting a meeting, registering online, and applying for financial assistance.
-- [Uniforms & Handbooks](https://pack510berkeley.org/#uniforms): Grade-level uniform guidance and local Bay Area / online Scout Shop details.
+- [Who We Are](https://pack510berkeley.org/#about): Founding-year 2026 story, three core pillars, meeting schedule, location at The East Bay School, and pack leader contact details.
+- [Pack 510 Calendar](https://pack510berkeley.org/#calendar): Live embedded Google Calendar of upcoming den meetings, East Bay hikes, and community service projects, plus council-wide event info.
+- [Join Pack 510](https://pack510berkeley.org/#join): Three-step guide to visiting a meeting, registering online, and applying for financial assistance, along with uniform and safety resources.
+- [Uniforms & Handbooks](https://pack510berkeley.org/#uniforms): Grade-level uniform guidance and local Bay Area / online Scout Shop details (including Piedmont, Pleasant Hill, Marin Council, and Online Scout Shop).
 - [Youth Safety & Adult Volunteers](https://pack510berkeley.org/#safety): Annual family safety guide, Safeguarding Youth Training (SYT), California AB 506 requirements, and volunteer information.
 
 ## Registration & Financial Aid
@@ -29,17 +31,17 @@
 
 ## Calendars & Events
 
-- [Pack 510 Public Google Calendar](https://calendar.google.com/calendar/embed?src=scouts%40pack510berkeley.org&ctz=America%2FLos_Angeles): View upcoming Pack 510 meetings, hikes, and service events in Pacific Time.
-- [Subscribe to Pack 510 Calendar](https://calendar.google.com/calendar/render?cid=scouts%40pack510berkeley.org): Add the public Pack 510 calendar directly to Google Calendar.
-- [Golden Gate Area Council Calendar](https://scoutingevent.com/023): Council-wide events open to registered Scouting America families anytime.
+- [Pack 510 Public Google Calendar](https://calendar.google.com/calendar/embed?src=scouts%40pack510berkeley.org&ctz=America%2FLos_Angeles): Embedded public schedule for Pack 510 meetings, East Bay hikes, and service events in Pacific Time.
+- [Golden Gate Area Council Calendar](https://scoutingevent.com/023): Separate council-wide events calendar open to registered Scouting America families anytime.
 
 ## Uniforms & Scout Shops
 
 Cub Scouts in Grades K to 4 wear the blue Field Uniform ("Class A") shirt and neckerchief. 5th graders (Arrow of Light) wear the tan Field Uniform shirt. Families are advised to buy the shirt slightly large so it lasts multiple years.
 
-- [Online Scout Shop](https://scoutshop.goldengatescouting.org): Golden Gate Area Council online store for uniforms and handbooks.
-- **Pleasant Hill Scout Shop:** 508 Contra Costa Blvd., Ste. K2, Pleasant Hill, CA 94523; 925-674-8500; Mon to Fri 10am to 6pm, Sat 10:30am to 3pm.
-- **Marin Council Scout Shop:** 225 West End Ave, San Rafael, CA 94915; 415-454-1081; Mon to Fri 9:30am to 4:30pm.
+- [Piedmont Council Scout Store (#042)](https://piedmontscouting.org/): 10 Highland Way (Piedmont Community Church campus), Piedmont, CA 94611; 510-547-4493; Open Mon to Fri, 9:00 a.m. to 5:00 p.m.
+- [Online Scout Shop](https://scoutshop.goldengatescouting.org): Golden Gate Area Council official online store for uniforms and handbooks.
+- **Pleasant Hill Scout Shop:** 508 Contra Costa Blvd., Ste. K2, Pleasant Hill, CA 94523; 925-674-8500; Mon to Fri 10:00 a.m. to 6:00 p.m., Sat 10:30 a.m. to 3:00 p.m.
+- **Marin Council Scout Shop:** 225 West End Ave, San Rafael, CA 94915; 415-454-1081; Mon to Fri 9:30 a.m. to 4:30 p.m.
 
 ## Youth Safety & Adult Volunteers
 
@@ -50,5 +52,4 @@ Cub Scouts in Grades K to 4 wear the blue Field Uniform ("Class A") shirt and ne
 ## Optional
 
 - **Public Information Policy:** This site publishes only public pack information. Youth names, personal parent contact details, and private links are never published.
-- **Volunteer Inquiries:** Parents interested in helping out can email `leaders@pack510berkeley.org`.
-
+- **Volunteer Inquiries:** Parents interested in helping shape Pack 510 can email `leaders@pack510berkeley.org`.

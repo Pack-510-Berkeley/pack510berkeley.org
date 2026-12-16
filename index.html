@@ -1,21 +1,34 @@
 <!DOCTYPE html>
 <html lang="en" class="no-js">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Tag / Analytics -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSPHMCFM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
+
   <title>Cub Scout Pack 510 | Berkeley, California</title>
-  <meta name="description" content="Cub Scout Pack 510 in Berkeley, California. Adventure, friendship, and outdoor skills for Kindergarten through 5th grade families. Golden Gate Area Council, Herms District." />
+  <meta name="description"
+    content="Cub Scout Pack 510 in Berkeley, California (Est. 2026). A welcoming, parent-run pack for K to 5 kids of all genders exploring the East Bay outdoors, serving others, and building community." />
   <meta name="theme-color" content="#003F87" />
   <link rel="canonical" href="https://pack510berkeley.org/" />
 
-  <!-- Open Graph / Social Sharing (Berkeley parent groups, iMessage, Slack, Facebook) -->
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://pack510berkeley.org/" />
   <meta property="og:site_name" content="Cub Scout Pack 510, Berkeley, California" />
   <meta property="og:title" content="Cub Scout Pack 510 | Berkeley, California" />
-  <meta property="og:description" content="Adventure, friendship, and outdoor skills for Kindergarten through 5th grade boys and girls in Berkeley. Visit a Tuesday meeting and try Cub Scouts!" />
-  <meta property="og:image" content="https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png" />
+  <meta property="og:description"
+    content="Established in 2026, Pack 510 is a welcoming, parent-run Berkeley Cub Scout pack for K to 5 kids of all genders. Visit a Tuesday meeting before registering." />
+  <meta property="og:image"
+    content="https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png" />
   <meta property="og:image:width" content="640" />
   <meta property="og:image:height" content="264" />
   <meta property="og:image:alt" content="Cub Scout Pack 510, Berkeley, California official banner" />
@@ -23,33 +36,39 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cub Scout Pack 510 | Berkeley, California" />
-  <meta name="twitter:description" content="Adventure, friendship, and outdoor skills for K-5th grade families in Berkeley, California. Golden Gate Area Council, Herms District." />
-  <meta name="twitter:image" content="https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png" />
+  <meta name="twitter:description"
+    content="Established in 2026, Cub Scout Pack 510 welcomes K to 5 families in Berkeley, California for East Bay outdoor adventure, service, and community." />
+  <meta name="twitter:image"
+    content="https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png" />
 
-  <!-- Favicons & Touch Icons (exported from polished Pack 510 master badge) -->
+  <!-- Favicons & Touch Icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png" />
+  <link rel="icon" type="image/png" href="assets/pack510_avatar_2000px.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
 
-  <!-- Brand Typography: Montserrat (700/800 Headings) & Inter (Body) -->
+  <!-- Strictly 2 Brand Fonts: Montserrat (700/800) & Inter (400/500/600) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap"
+    rel="stylesheet" />
 
   <!-- Progressive enhancement flag for accessible mobile menu -->
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
 
-  <!-- Structured Data (JSON-LD) for Local Search & Rich Previews -->
+  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "Cub Scout Pack 510, Berkeley, California",
       "alternateName": "Pack 510 Berkeley",
+      "foundingDate": "2026",
       "url": "https://pack510berkeley.org/",
       "logo": "https://pack510berkeley.org/assets/pack510_avatar_2000px.png",
       "image": "https://pack510berkeley.org/assets/pack510_workspace_banner_640x264_transparent.png",
-      "description": "Cub Scout Pack 510 serves boys and girls in Kindergarten through 5th grade in Berkeley, California. Part of the Herms District in the Golden Gate Area Council of Scouting America.",
+      "description": "Established in 2026, Cub Scout Pack 510 is a welcoming, parent-run pack serving kids of all genders in Kindergarten through 5th grade in Berkeley, California. Part of the Herms District in the Golden Gate Area Council of Scouting America.",
       "email": "mailto:leaders@pack510berkeley.org",
       "areaServed": {
         "@type": "City",
@@ -80,11 +99,10 @@
 
   <style>
     /* =========================================================
-       DESIGN TOKENS & BASE STYLES
-       Vertical-first editorial architecture with official
-       Cub Scout palette and WCAG 2.1 AA/AAA verified contrast.
+       BRAND PALETTE, 5-TREATMENT TYPOGRAPHY & 8PX SPACING SCALE
        ========================================================= */
     :root {
+      /* Official Palette */
       --scout-blue: #003F87;
       --scout-blue-dark: #002D62;
       --scout-blue-tint: #EFF6FF;
@@ -96,17 +114,47 @@
       --border: #E2E8F0;
       --slate: #1E293B;
       --slate-muted: #475569;
-      --measure: 760px;
-      --measure-wide: 920px;
-      --radius: 14px;
-      --radius-lg: 18px;
-      --shadow-xs: 0 1px 2px rgba(0, 45, 98, 0.05);
-      --shadow-sm: 0 1px 2px rgba(0, 45, 98, 0.04), 0 8px 24px -6px rgba(0, 45, 98, 0.07);
-      --shadow-md: 0 4px 12px rgba(0, 45, 98, 0.06), 0 16px 36px -10px rgba(0, 45, 98, 0.11);
-      --header-height: 72px;
+
+      /* Strictly 2 Font Families */
+      --font-display: 'Montserrat', Arial, sans-serif;
+      --font-body: 'Inter', Arial, sans-serif;
+
+      /* Strictly 5 Copy Treatments */
+      --text-display: clamp(2rem, 4.5vw, 3rem);
+      --text-section: clamp(1.375rem, 2.5vw, 1.75rem);
+      --text-sub: 1.125rem;
+      --text-body: 1rem;
+      --text-meta: 0.875rem;
+
+      /* Mathematically Ratioed 8px (0.5rem) Spacing Scale */
+      --space-1: 0.5rem;
+      /*  8px */
+      --space-2: 1rem;
+      /* 16px */
+      --space-3: 1.5rem;
+      /* 24px */
+      --space-4: 2rem;
+      /* 32px */
+      --space-5: 3rem;
+      /* 48px */
+      --space-6: 4.5rem;
+      /* 72px */
+      --space-7: 6rem;
+      /* 96px */
+
+      /* Layout & Surfaces */
+      --measure: 58rem;
+      /* 928px */
+      --radius: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 2px rgba(0, 45, 98, 0.04), 0 8px 24px -6px rgba(0, 45, 98, 0.06);
+      --shadow-md: 0 4px 12px rgba(0, 45, 98, 0.06), 0 16px 32px -10px rgba(0, 45, 98, 0.1);
+      --header-height: 4.5rem;
     }
 
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
     }
 
@@ -115,44 +163,79 @@
       -webkit-text-size-adjust: 100%;
     }
 
+    /* Treatment 4: Body Copy */
     body {
       margin: 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-      font-size: 16px;
-      line-height: 1.65;
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: var(--text-body);
+      line-height: 1.6;
       color: var(--slate);
       background-color: var(--white);
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
 
-    img, svg {
+    img,
+    svg {
       max-width: 100%;
     }
 
-    h1, h2, h3 {
-      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    strong {
+      font-weight: 600;
+    }
+
+    /* Treatment 1: Display (H1, Hero Headline Only) */
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: var(--text-display);
+      line-height: 1.12;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-wrap: balance;
+      color: var(--white);
+      margin: 0;
+    }
+
+    /* Treatment 2: Section Heading (H2, Major Section Titles Only) */
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: var(--text-section);
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-wrap: balance;
       color: var(--scout-blue);
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      margin-top: 0;
+      margin: 0;
+    }
+
+    /* Treatment 3: Subheading (H3, Card Titles & Subsection Headers) */
+    h3 {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--text-sub);
+      line-height: 1.35;
+      text-wrap: balance;
+      color: var(--scout-blue);
+      margin: 0;
     }
 
     p {
-      margin-top: 0;
-      margin-bottom: 1rem;
-    }
-
-    p, li, a {
+      margin: 0 0 var(--space-2);
+      max-width: 62ch;
+      text-wrap: pretty;
       overflow-wrap: break-word;
     }
 
-    .detail-body a,
-    .step-content a,
-    .shop-list a,
-    .safety-list a,
-    .contact-card a {
-      overflow-wrap: anywhere;
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    li {
+      text-wrap: pretty;
+      overflow-wrap: break-word;
     }
 
     a {
@@ -160,6 +243,7 @@
       font-weight: 500;
       text-underline-offset: 3px;
       text-decoration-thickness: 1.5px;
+      overflow-wrap: break-word;
       transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
     }
 
@@ -167,11 +251,19 @@
       color: var(--scout-blue-dark);
     }
 
+    .card a,
+    .shop-card a,
+    .step-content a,
+    .safety-list a,
+    .contact-card a {
+      overflow-wrap: anywhere;
+    }
+
     /* Accessible Focus States (WCAG 2.1 AA) */
     :focus-visible {
       outline: 3px solid var(--scout-blue);
       outline-offset: 3px;
-      border-radius: 5px;
+      border-radius: 4px;
     }
 
     .site-header :focus-visible,
@@ -180,7 +272,6 @@
       outline-color: var(--scout-gold);
     }
 
-    /* Screen-reader-only utility */
     .sr-only {
       position: absolute;
       width: 1px;
@@ -193,45 +284,36 @@
       border: 0;
     }
 
-    /* Skip-to-content link */
     .skip-link {
       position: absolute;
       top: -100px;
-      left: 16px;
+      left: var(--space-2);
       z-index: 1000;
       background-color: var(--scout-gold);
       color: var(--scout-blue-dark);
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-weight: 700;
-      font-size: 0.94rem;
-      padding: 12px 18px;
-      border-radius: 9px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--text-meta);
+      line-height: 1.4;
+      padding: var(--space-1) var(--space-2);
+      border-radius: 8px;
       text-decoration: none;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
     }
 
     .skip-link:focus {
-      top: 14px;
+      top: var(--space-2);
     }
 
     .container {
       width: 100%;
       max-width: var(--measure);
       margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    .container-wide {
-      width: 100%;
-      max-width: var(--measure-wide);
-      margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 var(--space-3);
     }
 
     /* =========================================================
        STICKY HEADER & MOBILE-FIRST NAVIGATION
-       Matches the exact #003F87 background of the unaltered
-       Pack 510 workspace banner for a seamless brand lockup.
+       Matches exact #003F87 background of the unaltered Pack 510 banner.
        ========================================================= */
     .site-header {
       position: sticky;
@@ -239,22 +321,22 @@
       z-index: 100;
       background-color: var(--scout-blue);
       border-bottom: 3px solid var(--scout-gold);
-      box-shadow: 0 4px 18px rgba(0, 29, 68, 0.22);
+      box-shadow: 0 4px 16px rgba(0, 29, 68, 0.18);
     }
 
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: var(--space-2);
       min-height: var(--header-height);
-      padding: 10px 0;
+      padding: var(--space-1) 0;
     }
 
     .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: var(--space-1);
       text-decoration: none;
       flex-shrink: 0;
     }
@@ -266,11 +348,10 @@
     }
 
     .brand-text-fallback {
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-weight: 800;
-      font-size: 1.02rem;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: var(--text-sub);
+      line-height: 1.35;
       color: var(--white);
     }
 
@@ -283,7 +364,7 @@
       padding: 0;
       background-color: rgba(255, 255, 255, 0.1);
       border: 1.5px solid rgba(255, 255, 255, 0.32);
-      border-radius: 9px;
+      border-radius: 8px;
       color: var(--white);
       cursor: pointer;
       transition: background-color 0.15s ease, border-color 0.15s ease;
@@ -317,21 +398,23 @@
     .nav-links {
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: var(--space-1);
       list-style: none;
       margin: 0;
       padding: 0;
     }
 
+    /* Treatment 5: Meta / UI Label (600 for nav) */
     .nav-links a {
       display: block;
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-weight: 700;
-      font-size: 0.94rem;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       text-decoration: none;
       color: var(--white);
-      padding: 12px 14px;
-      border-radius: 9px;
+      padding: var(--space-1) var(--space-2);
+      border-radius: 8px;
     }
 
     .nav-links a:hover,
@@ -344,7 +427,6 @@
       background-color: var(--scout-gold);
       color: var(--scout-blue-dark);
       text-align: center;
-      margin-top: 6px;
     }
 
     .nav-links .nav-cta:hover,
@@ -364,7 +446,7 @@
 
       .js .site-nav {
         display: none;
-        padding: 8px 0 12px;
+        padding: var(--space-2) 0 var(--space-1);
         border-top: 1px solid rgba(255, 255, 255, 0.16);
       }
 
@@ -381,9 +463,11 @@
       background-color: var(--scout-gold);
       color: var(--scout-blue-dark);
       border-bottom: 1px solid rgba(0, 45, 98, 0.14);
-      padding: 10px 16px;
-      font-size: 0.93rem;
-      font-weight: 600;
+      padding: var(--space-1) var(--space-2);
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       text-align: center;
     }
 
@@ -392,35 +476,35 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 6px 10px;
+      gap: var(--space-1);
     }
 
     .announcement-bar a {
       color: var(--scout-blue-dark);
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: underline;
     }
 
     /* =========================================================
-       BUTTONS
+       BUTTONS (Treatment 5: Inter 600, 0.875rem, line-height 1.4)
        ========================================================= */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-weight: 700;
-      font-size: 0.94rem;
-      line-height: 1.2;
+      gap: var(--space-1);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       text-decoration: none;
-      padding: 13px 24px;
+      padding: 0.75rem var(--space-3);
       min-height: 46px;
-      border-radius: 10px;
+      border-radius: 9px;
       border: 2px solid transparent;
       cursor: pointer;
       white-space: nowrap;
-      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
     }
 
     .btn:active {
@@ -430,7 +514,6 @@
     .btn-primary {
       background-color: var(--scout-gold);
       color: var(--scout-blue-dark);
-      box-shadow: 0 6px 18px rgba(0, 18, 46, 0.24);
     }
 
     .btn-primary:hover,
@@ -442,7 +525,7 @@
     .btn-secondary {
       background-color: rgba(255, 255, 255, 0.08);
       color: var(--white);
-      border-color: rgba(255, 255, 255, 0.72);
+      border-color: rgba(255, 255, 255, 0.75);
     }
 
     .btn-secondary:hover,
@@ -455,7 +538,6 @@
     .btn-blue {
       background-color: var(--scout-blue);
       color: var(--white);
-      box-shadow: 0 2px 8px rgba(0, 63, 135, 0.18);
     }
 
     .btn-blue:hover,
@@ -477,23 +559,18 @@
       border-color: var(--scout-blue-dark);
     }
 
-    .btn-sm {
-      padding: 10px 18px;
-      min-height: 42px;
-      font-size: 0.875rem;
-    }
-
     /* =========================================================
-       HERO SECTION (Vertical Centered Editorial Composition)
+       HERO SECTION (Generous Vertical Breathing Room)
+       Mobile vertical padding: 4rem | Desktop: 6rem (--space-7)
        ========================================================= */
     .hero {
       position: relative;
       overflow: hidden;
       background:
-        radial-gradient(ellipse 80% 55% at 50% 0%, rgba(252, 209, 22, 0.13) 0%, rgba(252, 209, 22, 0) 68%),
+        radial-gradient(ellipse 75% 55% at 50% 0%, rgba(252, 209, 22, 0.12) 0%, rgba(252, 209, 22, 0) 68%),
         linear-gradient(180deg, var(--scout-blue) 0%, #003575 56%, var(--scout-blue-dark) 100%);
       color: var(--white);
-      padding: 52px 0 98px;
+      padding: 4rem 0 calc(4rem + 56px);
       text-align: center;
       scroll-margin-top: var(--header-height);
     }
@@ -506,127 +583,114 @@
       align-items: center;
     }
 
-    .hero-eyebrow {
-      display: inline-flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 6px;
-      max-width: 100%;
-      background-color: rgba(252, 209, 22, 0.13);
-      color: var(--scout-gold);
-      border: 1px solid rgba(252, 209, 22, 0.42);
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-weight: 700;
-      font-size: 0.76rem;
-      line-height: 1.35;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 22px;
+    /* Understated plain-text council/district line (Treatment 5, no pill/box) */
+    .hero-council {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
+      text-wrap: balance;
+      color: #CBD5E1;
+      margin: 0 0 var(--space-3);
+      max-width: none;
     }
 
-    .hero h1 {
-      color: var(--white);
-      font-size: clamp(1.8rem, 5.5vw, 3.45rem);
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      line-height: 1.1;
-      margin-bottom: 18px;
+    .hero-title {
+      margin-bottom: var(--space-3);
     }
 
     .hero-location {
       display: block;
-      margin-top: 8px;
-      color: var(--scout-gold);
-      font-size: clamp(1.25rem, 3.2vw, 1.75rem);
+      margin-top: var(--space-1);
+      font-family: var(--font-display);
       font-weight: 700;
-      letter-spacing: 0.01em;
-      line-height: 1.25;
+      font-size: var(--text-section);
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--scout-gold);
     }
 
+    /* Treatment 3 (regular weight 400, 1.125rem, text-wrap: balance) */
     .hero-sub {
-      font-size: clamp(1.04rem, 2.2vw, 1.18rem);
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: var(--text-sub);
+      line-height: 1.45;
+      text-wrap: balance;
       color: #E2E8F0;
-      max-width: 580px;
-      margin: 0 auto 28px;
-      line-height: 1.6;
+      max-width: 54ch;
+      margin: 0 auto var(--space-4);
     }
 
     .hero-actions {
       display: flex;
       flex-direction: column;
       width: 100%;
-      max-width: 340px;
-      gap: 12px;
-      margin-bottom: 34px;
+      max-width: 22rem;
+      gap: var(--space-2);
+      margin-bottom: var(--space-5);
     }
 
     .hero-actions .btn {
       width: 100%;
     }
 
-    /* Compact Vertical-Friendly Quick-Facts Strip */
-    .hero-facts-bar {
+    /* Clean Quick-Facts Strip (Treatment 5) */
+    .hero-facts {
       width: 100%;
-      background-color: rgba(0, 24, 56, 0.56);
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      max-width: 48rem;
+      list-style: none;
+      margin: 0;
+      padding: var(--space-3);
+      background-color: rgba(0, 24, 56, 0.52);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: var(--radius);
-      padding: 16px 20px;
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: var(--space-2) var(--space-4);
       text-align: left;
     }
 
-    .hero-facts-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    .hero-facts-list li {
+    .hero-facts li {
       display: flex;
       align-items: baseline;
-      gap: 10px;
-      font-size: 0.93rem;
+      gap: var(--space-2);
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       color: #E2E8F0;
-      line-height: 1.45;
     }
 
     .hero-fact-label {
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
+      font-weight: 600;
       color: var(--scout-gold);
       flex-shrink: 0;
-      min-width: 80px;
+      min-width: 4.5rem;
     }
 
-    /* East Bay Hills SVG Horizon Divider */
+    /* Layered East Bay Hills SVG Horizon */
     .hero-hills {
       position: absolute;
       left: 0;
       right: 0;
       bottom: -1px;
       width: 100%;
-      height: 64px;
+      height: 56px;
       display: block;
       pointer-events: none;
       z-index: 1;
     }
 
     /* =========================================================
-       SECTIONS & EDITORIAL HEADERS
+       SECTIONS & HEADING RHYTHM
+       Mobile vertical padding: --space-5 (48px)
+       Desktop vertical padding: --space-6 (72px)
        ========================================================= */
     .section {
-      padding: 58px 0;
-      scroll-margin-top: calc(var(--header-height) + 8px);
+      padding: var(--space-5) 0;
+      scroll-margin-top: calc(var(--header-height) + var(--space-1));
     }
 
     .section-alt {
@@ -636,103 +700,106 @@
     }
 
     .section-header {
-      margin-bottom: 28px;
-    }
-
-    .section-eyebrow {
-      display: inline-block;
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--scout-blue);
-      margin-bottom: 8px;
-    }
-
-    .section-title {
-      font-size: clamp(1.65rem, 3.6vw, 2.2rem);
-      font-weight: 800;
-      margin-bottom: 12px;
+      margin-bottom: var(--space-4);
     }
 
     .section-rule {
-      width: 44px;
-      height: 3.5px;
+      width: 48px;
+      height: 3px;
       background-color: var(--scout-gold);
       border-radius: 2px;
-      margin-bottom: 18px;
+      margin: var(--space-2) 0 var(--space-3);
     }
 
-    .lead {
-      font-size: 1.06rem;
-      color: var(--slate);
-      margin-bottom: 0;
+    .subsection {
+      margin-top: var(--space-5);
+      scroll-margin-top: calc(var(--header-height) + var(--space-2));
     }
 
     /* =========================================================
-       WHO WE ARE (Vertical Editorial Detail Stack)
+       FLEXIBLE GRIDS & CARDS
        ========================================================= */
-    .detail-stack {
+    .auto-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: var(--space-3);
+    }
+
+    .card {
       background-color: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
+      padding: var(--space-3);
       box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      display: block;
+      margin-bottom: var(--space-2);
+    }
+
+    .card h3 {
+      margin-bottom: var(--space-1);
+    }
+
+    /* Logistics & Contact Block */
+    .logistics-card {
+      margin-top: var(--space-4);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
       overflow: hidden;
     }
 
-    .detail-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 16px;
-      padding: 22px 20px;
+    .logistics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     }
 
-    .detail-row + .detail-row {
+    .logistics-item {
+      padding: var(--space-3);
+      min-width: 0;
+    }
+
+    .logistics-item+.logistics-item {
       border-top: 1px solid var(--border);
     }
 
-    .detail-icon {
-      width: 46px;
-      height: 46px;
-      flex-shrink: 0;
-      display: block;
+    .logistics-item h3 {
+      margin-bottom: var(--space-1);
     }
 
-    .detail-body {
-      min-width: 0;
-      flex: 1;
-    }
-
-    .detail-body h3 {
-      font-size: 1.08rem;
-      margin-bottom: 5px;
-    }
-
-    .detail-body p,
-    .detail-body address {
-      margin: 0;
+    .logistics-item address {
       font-style: normal;
-      color: var(--slate);
-      font-size: 0.97rem;
+      margin: 0;
     }
 
-    /* Contact & Pack Updates Callout */
     .contact-card {
-      margin-top: 22px;
+      margin-top: var(--space-3);
       background-color: var(--scout-blue-tint);
       border: 1px solid var(--scout-blue-border);
       border-radius: var(--radius-lg);
-      padding: 22px 20px;
+      padding: var(--space-3);
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: var(--space-3);
     }
 
     .contact-card-top {
       display: flex;
       align-items: flex-start;
-      gap: 16px;
+      gap: var(--space-2);
+      min-width: 0;
+    }
+
+    .contact-card-icon {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      display: block;
     }
 
     .contact-card-body {
@@ -740,34 +807,17 @@
       flex: 1;
     }
 
-    .contact-card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 6px;
-    }
-
-    .contact-card p {
-      margin: 0;
-      font-size: 0.96rem;
+    .contact-card-body h3 {
+      margin-bottom: var(--space-1);
     }
 
     .contact-card-action {
-      display: flex;
+      flex-shrink: 0;
     }
 
     /* =========================================================
-       PACK CALENDAR SECTION
+       CALENDAR SECTION (#calendar)
        ========================================================= */
-    .calendar-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 20px;
-    }
-
-    .calendar-shell {
-      margin-top: 24px;
-    }
-
     .calendar-frame {
       background-color: var(--white);
       border: 1px solid var(--border);
@@ -781,18 +831,21 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      padding: 12px 18px;
+      gap: var(--space-1);
+      padding: var(--space-2) var(--space-3);
       background-color: var(--scout-blue);
       color: var(--white);
-      font-size: 0.86rem;
-      font-weight: 600;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
     }
 
     .calendar-bar-status {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: var(--space-1);
+      font-weight: 600;
     }
 
     .calendar-bar-dot {
@@ -803,8 +856,7 @@
     }
 
     .calendar-bar-tz {
-      color: #E2E8F0;
-      font-weight: 500;
+      color: #CBD5E1;
     }
 
     .calendar-frame iframe {
@@ -814,30 +866,25 @@
       border: 0;
     }
 
-    .calendar-note {
-      margin-top: 16px;
-      padding: 16px 20px;
+    .council-note {
+      margin-top: var(--space-3);
+      padding: var(--space-2) var(--space-3);
       background-color: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 0.93rem;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       color: var(--slate-muted);
     }
 
-    .calendar-note strong {
+    .council-note strong {
       color: var(--slate);
     }
 
-    .calendar-note-link {
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
     /* =========================================================
-       JOIN PACK 510 (Vertical 3-Step Timeline)
+       JOIN PACK 510: VERTICAL 3-STEP FLOW
        ========================================================= */
     .stepper {
       list-style: none;
@@ -845,15 +892,13 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 18px;
-      position: relative;
+      gap: var(--space-3);
     }
 
     .step-item {
-      position: relative;
       display: flex;
       align-items: stretch;
-      gap: 14px;
+      gap: var(--space-2);
     }
 
     .step-rail {
@@ -861,7 +906,7 @@
       flex-direction: column;
       align-items: center;
       flex-shrink: 0;
-      padding-top: 22px;
+      padding-top: var(--space-3);
     }
 
     .step-num {
@@ -871,27 +916,24 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-weight: 800;
-      font-size: 0.95rem;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       background-color: var(--scout-blue);
       color: var(--white);
-      position: relative;
-      z-index: 1;
-      box-shadow: 0 2px 6px rgba(0, 63, 135, 0.22);
     }
 
     .step-item-featured .step-num {
       background-color: var(--scout-gold);
       color: var(--scout-blue-dark);
-      box-shadow: 0 2px 8px rgba(0, 45, 98, 0.16);
     }
 
     .step-connector {
       flex: 1;
       width: 2px;
-      margin-top: 8px;
-      background: linear-gradient(180deg, var(--scout-blue-border) 0%, var(--border) 100%);
+      margin-top: var(--space-1);
+      background-color: var(--border);
       border-radius: 2px;
     }
 
@@ -905,167 +947,155 @@
       background-color: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 22px 20px;
+      padding: var(--space-3);
       box-shadow: var(--shadow-sm);
     }
 
     .step-item-featured .step-content {
       border-color: #CBD5E1;
       border-left: 4px solid var(--scout-gold);
-      background: linear-gradient(180deg, #FFFDF3 0%, #FFFFFF 36%);
+      background: linear-gradient(180deg, #FFFDF4 0%, #FFFFFF 35%);
       box-shadow: var(--shadow-md);
     }
 
-    .step-kicker {
-      display: block;
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--slate-muted);
-      margin-bottom: 3px;
-    }
-
     .step-content h3 {
-      font-size: 1.16rem;
-      margin-bottom: 10px;
-    }
-
-    .step-content p {
-      font-size: 0.96rem;
-      margin-bottom: 12px;
+      margin-bottom: var(--space-1);
     }
 
     .fee-box {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
-      gap: 4px 10px;
-      margin: 12px 0 16px;
-      padding: 12px 15px;
+      gap: var(--space-1) var(--space-2);
+      margin: var(--space-2) 0 var(--space-3);
+      padding: var(--space-2);
       background-color: var(--scout-blue-tint);
       border: 1px solid var(--scout-blue-border);
       border-radius: 10px;
-      font-size: 0.93rem;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
+      color: var(--slate);
     }
 
     .fee-box strong {
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 1.06rem;
+      font-size: var(--text-sub);
       color: var(--scout-blue);
     }
 
     .step-cta {
-      margin-top: 14px;
+      margin-top: var(--space-2);
     }
 
     /* =========================================================
-       UNIFORMS, HANDBOOKS & YOUTH SAFETY (Vertical Stack)
+       UNIFORMS, SCOUT SHOPS & YOUTH SAFETY (Inside #join)
        ========================================================= */
-    .resource-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 22px;
-    }
-
     .resource-card {
-      background-color: var(--white);
+      background-color: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 24px 20px;
-      box-shadow: var(--shadow-sm);
-      scroll-margin-top: calc(var(--header-height) + 16px);
+      padding: var(--space-3);
     }
 
     .resource-head {
       display: flex;
       align-items: center;
-      gap: 14px;
-      margin-bottom: 18px;
+      gap: var(--space-2);
+      margin-bottom: var(--space-3);
     }
 
-    .resource-head h3 {
-      font-size: 1.2rem;
-      margin: 0;
+    .resource-head .card-icon {
+      margin-bottom: 0;
+      flex-shrink: 0;
     }
 
-    .grade-list {
+    .grade-grid {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin: 0 0 18px;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: var(--space-2);
+      margin-bottom: var(--space-3);
     }
 
     .grade-item {
-      background-color: var(--surface);
+      background-color: var(--white);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 13px 16px;
-      font-size: 0.94rem;
+      border-radius: var(--radius);
+      padding: var(--space-2);
+      min-width: 0;
     }
 
-    .grade-item strong {
+    .grade-label {
       display: block;
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 0.84rem;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       color: var(--scout-blue);
-      margin-bottom: 2px;
+      margin-bottom: var(--space-1);
     }
 
-    .shop-list {
+    .shop-grid {
       list-style: none;
-      margin: 14px 0 0;
+      margin: var(--space-3) 0 0;
       padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: var(--space-2);
+    }
+
+    .shop-card {
+      background-color: var(--white);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      background-color: var(--surface);
-    }
-
-    .shop-list li {
-      padding: 14px 16px;
-      font-size: 0.94rem;
-      line-height: 1.5;
-    }
-
-    .shop-list li + li {
-      border-top: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-2);
+      min-width: 0;
     }
 
     .shop-name {
       display: block;
-      font-weight: 700;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--text-body);
+      line-height: 1.4;
       color: var(--scout-blue);
-      margin-bottom: 2px;
+      margin-bottom: var(--space-1);
     }
 
+    /* Treatment 5: Store addresses & hours */
     .shop-meta {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       color: var(--slate-muted);
-      font-size: 0.89rem;
+    }
+
+    .shop-meta+.shop-meta {
+      margin-top: var(--space-1);
     }
 
     .safety-list {
       list-style: none;
-      margin: 14px 0 18px;
+      margin: var(--space-3) 0;
       padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: var(--space-2);
     }
 
     .safety-list li {
       display: flex;
       align-items: flex-start;
-      gap: 11px;
-      padding: 13px 16px;
-      background-color: var(--surface);
+      gap: var(--space-2);
+      padding: var(--space-2);
+      background-color: var(--white);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      font-size: 0.95rem;
+      border-radius: var(--radius);
     }
 
-    .safety-list li > span {
+    .safety-list li>span {
       min-width: 0;
       flex: 1;
     }
@@ -1074,16 +1104,15 @@
       width: 20px;
       height: 20px;
       flex-shrink: 0;
-      margin-top: 2px;
+      margin-top: 3px;
       color: var(--scout-blue);
     }
 
     .volunteer-banner {
-      padding: 15px 18px;
+      padding: var(--space-2);
       background-color: var(--scout-blue-tint);
       border: 1px solid var(--scout-blue-border);
-      border-radius: 11px;
-      font-size: 0.95rem;
+      border-radius: var(--radius);
     }
 
     .ext-icon {
@@ -1095,14 +1124,17 @@
     }
 
     /* =========================================================
-       FOOTER (Clean Vertical-Friendly Civic Emblem Layout)
+       FOOTER (Treatment 5: Meta / UI Label)
        ========================================================= */
     .site-footer {
       background-color: var(--scout-blue-dark);
       color: #E2E8F0;
       border-top: 4px solid var(--scout-gold);
-      padding: 44px 0 40px;
-      font-size: 0.93rem;
+      padding: var(--space-5) 0;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--text-meta);
+      line-height: 1.4;
       text-align: center;
     }
 
@@ -1110,7 +1142,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 20px;
+      gap: var(--space-3);
     }
 
     .footer-badge {
@@ -1120,23 +1152,20 @@
     }
 
     .footer-title {
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-weight: 800;
-      font-size: 1.06rem;
+      font-weight: 600;
       color: var(--white);
-      margin-bottom: 4px;
+      margin-bottom: var(--space-1);
     }
 
     .footer-sub {
       color: #CBD5E1;
-      font-size: 0.89rem;
     }
 
     .footer-nav {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px 22px;
+      gap: var(--space-1) var(--space-3);
       list-style: none;
       margin: 0;
       padding: 0;
@@ -1145,7 +1174,7 @@
     .footer-nav a {
       color: #F1F5F9;
       text-decoration: none;
-      font-weight: 500;
+      font-weight: 600;
     }
 
     .footer-nav a:hover {
@@ -1155,12 +1184,11 @@
 
     .footer-meta {
       width: 100%;
-      padding-top: 18px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: var(--space-3);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      font-size: 0.89rem;
+      gap: var(--space-1);
       color: #CBD5E1;
     }
 
@@ -1174,7 +1202,7 @@
     }
 
     /* =========================================================
-       RESPONSIVE REFINEMENTS (Vertical-First Across All Screens)
+       RESPONSIVE BREAKPOINTS
        ========================================================= */
     @media (min-width: 600px) {
       .hero-actions {
@@ -1187,23 +1215,14 @@
         width: auto;
       }
 
-      .grade-list {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
       .calendar-frame iframe {
         height: 520px;
       }
     }
 
     @media (min-width: 768px) {
-      .container,
-      .container-wide {
-        padding: 0 28px;
-      }
-
       .brand-logo {
-        height: 44px;
+        height: 48px;
       }
 
       .nav-toggle {
@@ -1217,102 +1236,70 @@
       .nav-links {
         flex-direction: row;
         align-items: center;
-        gap: 4px;
+        gap: var(--space-1);
       }
 
       .nav-links a {
-        padding: 8px 11px;
-        font-size: 0.87rem;
         white-space: nowrap;
       }
 
       .nav-links .nav-cta {
-        margin-top: 0;
-        margin-left: 6px;
-        padding: 9px 16px;
+        margin-left: var(--space-1);
       }
 
       .hero {
-        padding: 68px 0 124px;
+        padding: var(--space-7) 0 calc(var(--space-7) + 88px);
       }
 
       .hero-hills {
-        height: 92px;
+        height: 88px;
       }
 
-      .hero-facts-bar {
-        padding: 18px 24px;
-      }
-
-      .hero-facts-list {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px 24px;
+      .hero-facts {
+        padding: var(--space-3) var(--space-4);
       }
 
       .section {
-        padding: 74px 0;
+        padding: var(--space-6) 0;
       }
 
-      .detail-row {
-        padding: 24px 28px;
-        gap: 20px;
+      .auto-grid {
+        gap: var(--space-4);
+      }
+
+      .card,
+      .step-content,
+      .resource-card,
+      .contact-card,
+      .logistics-item {
+        padding: var(--space-4);
+      }
+
+      .logistics-item+.logistics-item {
+        border-top: 0;
+        border-left: 1px solid var(--border);
       }
 
       .contact-card {
-        padding: 24px 28px;
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
       }
 
       .step-item {
-        gap: 18px;
+        gap: var(--space-3);
       }
 
-      .step-content {
-        padding: 26px 28px;
+      .shop-grid {
+        gap: var(--space-3);
       }
 
-      .resource-card {
-        padding: 30px 32px;
+      .shop-card {
+        padding: var(--space-3);
       }
 
       .calendar-frame iframe {
         height: 580px;
-      }
-
-      .calendar-note {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-      }
-    }
-
-    @media (min-width: 960px) {
-      .brand-logo {
-        height: 48px;
-      }
-
-      .nav-links {
-        gap: 6px;
-      }
-
-      .nav-links a {
-        padding: 8px 13px;
-        font-size: 0.91rem;
-      }
-
-      .nav-links .nav-cta {
-        margin-left: 8px;
-        padding: 10px 18px;
-      }
-
-      .hero {
-        padding: 78px 0 138px;
-      }
-
-      .hero-hills {
-        height: 106px;
       }
     }
 
@@ -1324,7 +1311,9 @@
         scroll-behavior: auto;
       }
 
-      *, *::before, *::after {
+      *,
+      *::before,
+      *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
@@ -1332,6 +1321,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1340,36 +1330,26 @@
        HEADER & MOBILE-FIRST NAVIGATION
        ========================================================= -->
   <header class="site-header">
-    <div class="container-wide header-inner">
+    <div class="container header-inner">
       <a href="#home" class="brand-link" aria-label="Cub Scout Pack 510, Berkeley, California, Home">
-        <img
-          src="assets/pack510_workspace_banner_640x264_transparent.png"
-          alt="Cub Scout Pack 510, Berkeley, California"
-          width="640"
-          height="264"
-          class="brand-logo"
-          decoding="async"
-          onerror="this.style.display='none'; document.getElementById('brand-fallback').style.display='inline';"
-        />
+        <img src="assets/pack510_workspace_banner_640x264_transparent.png"
+          alt="Cub Scout Pack 510, Berkeley, California" width="640" height="264" class="brand-logo" decoding="async"
+          onerror="this.style.display='none'; document.getElementById('brand-fallback').style.display='inline';" />
         <span id="brand-fallback" class="brand-text-fallback" style="display: none;">
-          Cub Scout Pack 510 &bull; Berkeley, California
+          Cub Scout Pack 510 &middot; Berkeley, California
         </span>
       </a>
 
-      <button
-        type="button"
-        class="nav-toggle"
-        id="nav-toggle"
-        aria-expanded="false"
-        aria-controls="primary-nav"
-        aria-label="Open navigation menu"
-      >
-        <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Open navigation menu">
+        <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
           <line x1="4" y1="6" x2="20" y2="6" />
           <line x1="4" y1="12" x2="20" y2="12" />
           <line x1="4" y1="18" x2="20" y2="18" />
         </svg>
-        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
           <line x1="6" y1="6" x2="18" y2="18" />
           <line x1="18" y1="6" x2="6" y2="18" />
         </svg>
@@ -1380,7 +1360,7 @@
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#calendar">Calendar</a></li>
-          <li><a href="#resources">Uniforms &amp; Safety</a></li>
+          <li><a href="#uniforms">Uniforms &amp; Safety</a></li>
           <li><a href="#join" class="nav-cta">Join Pack 510</a></li>
         </ul>
       </nav>
@@ -1393,7 +1373,7 @@
   <div class="announcement-bar" role="region" aria-label="Pack announcement">
     <div class="container announcement-inner">
       <span>Next Pack Meeting: Tuesday, 5:30 PM at The East Bay School.</span>
-      <a href="#calendar">See Calendar &rarr;</a>
+      <a href="#calendar">See Calendar</a>
     </div>
   </div>
   -->
@@ -1405,120 +1385,138 @@
          ========================================================= -->
     <section id="home" class="hero" aria-labelledby="hero-heading">
       <div class="container hero-inner">
-        <span class="hero-eyebrow">Golden Gate Area Council &bull; Herms District</span>
-        <h1 id="hero-heading">
+        <p class="hero-council">Golden Gate Area Council &middot; Herms District &middot; Est.&nbsp;2026</p>
+
+        <h1 id="hero-heading" class="hero-title">
           Cub Scout Pack&nbsp;510
           <span class="hero-location">Berkeley, California</span>
         </h1>
+
         <p class="hero-sub">
-          Adventure, friendship, and outdoor skills for Kindergarten through 5th grade families in Berkeley.
+          A welcoming, parent-run Berkeley Cub Scout pack giving K to 5 kids of all genders a safe space to explore the
+          East Bay, build confidence, and serve others.
         </p>
 
         <div class="hero-actions">
           <a href="#join" class="btn btn-primary">
             Join Pack 510
-            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M4 10h12M11 5l5 5-5 5" />
             </svg>
           </a>
           <a href="#calendar" class="btn btn-secondary">View Pack Calendar</a>
         </div>
 
-        <aside class="hero-facts-bar" aria-label="Pack 510 at a glance">
-          <ul class="hero-facts-list">
-            <li>
-              <span class="hero-fact-label">Who</span>
-              <span>Boys &amp; girls in Grades K to 5</span>
-            </li>
-            <li>
-              <span class="hero-fact-label">When</span>
-              <span>Every other Tuesday, 5:30 to 6:30 p.m.</span>
-            </li>
-            <li>
-              <span class="hero-fact-label">Where</span>
-              <span>The East Bay School, 2340 Durant Ave</span>
-            </li>
-            <li>
-              <span class="hero-fact-label">Try First</span>
-              <span>Visit a meeting before registering</span>
-            </li>
-          </ul>
-        </aside>
+        <ul class="hero-facts" aria-label="Pack 510 at a glance">
+          <li>
+            <span class="hero-fact-label">Who</span>
+            <span>All genders, Grades K to 5</span>
+          </li>
+          <li>
+            <span class="hero-fact-label">When</span>
+            <span>Every other Tuesday, 5:30 to 6:30 p.m.</span>
+          </li>
+          <li>
+            <span class="hero-fact-label">Where</span>
+            <span>The East Bay School, 2340 Durant Ave</span>
+          </li>
+          <li>
+            <span class="hero-fact-label">Try First</span>
+            <span>Visit a meeting before registering</span>
+          </li>
+        </ul>
       </div>
 
       <!-- Layered East Bay Hills Horizon Divider -->
-      <img
-        src="assets/east-bay-hills.svg"
-        alt=""
-        class="hero-hills"
-        width="1440"
-        height="140"
-        aria-hidden="true"
-      />
+      <img src="assets/east-bay-hills.svg" alt="" class="hero-hills" width="1440" height="140" aria-hidden="true" />
     </section>
 
     <!-- =========================================================
-         WHO WE ARE / AT A GLANCE
+         WHO WE ARE (Warm Founding-Year Story & 3 Core Pillars)
          ========================================================= -->
     <section id="about" class="section" aria-labelledby="about-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Welcome Families</span>
-          <h2 id="about-heading" class="section-title">Who We Are</h2>
+          <h2 id="about-heading">Who We Are</h2>
           <div class="section-rule" aria-hidden="true"></div>
-          <p class="lead">
-            Cub Scout Pack 510 serves boys and girls in Kindergarten through 5th grade in Berkeley, California.
-            We are part of the Herms District in the Golden Gate Area Council of Scouting America.
-            Families are welcome to visit a meeting and try Cub Scouts before registering.
+          <p>
+            Established in 2026, Cub Scout Pack 510 is a brand-new, parent-volunteer-run pack serving kids of all
+            genders in Kindergarten through 5th grade across Berkeley. We are part of the Herms District in the Golden
+            Gate Area Council of Scouting America.
+          </p>
+          <p>
+            Because we are just getting started, we are looking for curious kids ready to try new things and bold,
+            community-minded adults excited to help shape Pack 510 in their own vision. Families are always welcome to
+            visit a Tuesday meeting and try Cub Scouts before registering.
           </p>
         </div>
 
-        <div class="detail-stack">
-          <article class="detail-row">
-            <img src="assets/icon-calendar.svg" alt="" width="46" height="46" class="detail-icon" aria-hidden="true" />
-            <div class="detail-body">
+        <div class="auto-grid">
+          <article class="card">
+            <img src="assets/icon-hiking.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
+            <h3>East Bay Outdoors</h3>
+            <p>
+              Hands-on Cub Scout Adventures, local East Bay hikes, and outdoor skills that spark curiosity and
+              confidence.
+            </p>
+          </article>
+
+          <article class="card">
+            <img src="assets/icon-calendar.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
+            <h3>Active Community Service</h3>
+            <p>
+              Monthly service projects and family outings that help kids care for Berkeley neighborhoods and learn by
+              helping others.
+            </p>
+          </article>
+
+          <article class="card">
+            <img src="assets/icon-location.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
+            <h3>New Berkeley Communities</h3>
+            <p>
+              A safe, friendly space where families from different schools and neighborhoods connect through games,
+              teamwork, and awards.
+            </p>
+          </article>
+        </div>
+
+        <div class="logistics-card">
+          <div class="logistics-grid">
+            <div class="logistics-item">
               <h3>When We Meet</h3>
               <p>
-                Every other Tuesday, 5:30 to 6:30 p.m. (holidays excluded), plus one monthly family outing or community service project.
+                Every other Tuesday, 5:30 to 6:30 p.m. (holidays excluded), plus one monthly family outing or community
+                service project.
               </p>
             </div>
-          </article>
-
-          <article class="detail-row">
-            <img src="assets/icon-location.svg" alt="" width="46" height="46" class="detail-icon" aria-hidden="true" />
-            <div class="detail-body">
+            <div class="logistics-item">
               <h3>Where We Meet</h3>
               <address>
-                <strong>The East Bay School</strong>, 2340 Durant Ave, Berkeley, CA
+                <strong>The East Bay School</strong><br />
+                2340 Durant Ave<br />
+                Berkeley, CA
               </address>
             </div>
-          </article>
-
-          <article class="detail-row">
-            <img src="assets/icon-hiking.svg" alt="" width="46" height="46" class="detail-icon" aria-hidden="true" />
-            <div class="detail-body">
-              <h3>What We Do</h3>
-              <p>
-                Hands-on Cub Scout Adventures, local East Bay hikes, community service, games, and award ceremonies.
-              </p>
-            </div>
-          </article>
+          </div>
         </div>
 
         <div class="contact-card">
           <div class="contact-card-top">
-            <img src="assets/icon-mail.svg" alt="" width="46" height="46" class="detail-icon" aria-hidden="true" />
+            <img src="assets/icon-mail.svg" alt="" width="44" height="44" class="contact-card-icon"
+              aria-hidden="true" />
             <div class="contact-card-body">
               <h3>Contact &amp; Pack Updates</h3>
               <p>
-                Questions about visiting a meeting or joining Pack 510? Email our adult leaders at
+                Questions about visiting a meeting or helping shape our founding year? Email our adult leaders at
                 <a href="mailto:leaders@pack510berkeley.org"><strong>leaders@pack510berkeley.org</strong></a>.
-                We will add you to our family email group (<strong>families@pack510berkeley.org</strong>) for meeting reminders and outing details.
+                We will add you to our family email group (<strong>families@pack510berkeley.org</strong>) for meeting
+                reminders and outing details.
               </p>
             </div>
           </div>
           <div class="contact-card-action">
-            <a href="mailto:leaders@pack510berkeley.org?subject=Pack%20510%20Berkeley%20Inquiry" class="btn btn-blue btn-sm">
+            <a href="mailto:leaders@pack510berkeley.org?subject=Pack%20510%20Berkeley%20Inquiry" class="btn btn-blue">
               Email Pack Leaders
             </a>
           </div>
@@ -1532,84 +1530,47 @@
     <section id="calendar" class="section section-alt" aria-labelledby="calendar-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Upcoming Schedule</span>
-          <h2 id="calendar-heading" class="section-title">Pack 510 Calendar</h2>
+          <h2 id="calendar-heading">Pack 510 Calendar</h2>
           <div class="section-rule" aria-hidden="true"></div>
-          <p class="lead">
-            View our upcoming den meetings, pack hikes, and community service events below.
-            Click any event for location details, packing checklists, and updates.
+          <p>
+            View our upcoming den meetings, East Bay hikes, and community service events below. Select any event for
+            location details and packing checklists.
           </p>
-
-          <div class="calendar-actions">
-            <a
-              href="https://calendar.google.com/calendar/render?cid=scouts%40pack510berkeley.org"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-blue btn-sm"
-            >
-              + Add to Google Calendar<span class="sr-only"> (opens in a new tab)</span>
-            </a>
-            <a
-              href="https://calendar.google.com/calendar/embed?src=scouts%40pack510berkeley.org&ctz=America%2FLos_Angeles"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline-blue btn-sm"
-            >
-              Open Full Calendar
-              <svg class="ext-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M6 3h7v7M13 3L6 10" />
-              </svg><span class="sr-only"> (opens in a new tab)</span>
-            </a>
-          </div>
         </div>
-      </div>
 
-      <div class="container-wide calendar-shell">
         <div class="calendar-frame">
           <div class="calendar-bar">
             <span class="calendar-bar-status">
               <span class="calendar-bar-dot" aria-hidden="true"></span>
-              Live Pack 510 Schedule
+              Pack 510 Public Schedule
             </span>
             <span class="calendar-bar-tz">Pacific Time (America/Los_Angeles)</span>
           </div>
           <iframe
             src="https://calendar.google.com/calendar/embed?src=scouts%40pack510berkeley.org&ctz=America%2FLos_Angeles"
-            title="Cub Scout Pack 510 Berkeley Public Calendar"
-            loading="lazy"
-          ></iframe>
+            title="Cub Scout Pack 510 Berkeley Public Calendar" loading="lazy"></iframe>
         </div>
 
-        <div class="calendar-note">
-          <span>
-            <strong>More Local Adventures:</strong> Registered Scouting America families are also welcome to attend Golden Gate Area Council events anytime.
-            View the council calendar at
-            <a href="https://scoutingevent.com/023" target="_blank" rel="noopener noreferrer">scoutingevent.com/023<span class="sr-only"> (opens in a new tab)</span></a>.
-          </span>
-          <a
-            href="https://calendar.google.com/calendar/embed?src=scouts%40pack510berkeley.org&ctz=America%2FLos_Angeles"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="calendar-note-link"
-          >
-            Open in New Tab &rarr;<span class="sr-only"> (opens in a new tab)</span>
-          </a>
-        </div>
+        <p class="council-note">
+          <strong>Council-Wide Events:</strong> Registered Scouting America families are also welcome to attend Golden
+          Gate Area Council events anytime at
+          <a href="https://scoutingevent.com/023" target="_blank" rel="noopener noreferrer">scoutingevent.com/023<span
+              class="sr-only"> (opens in a new tab)</span></a>.
+        </p>
       </div>
     </section>
 
     <!-- =========================================================
-         JOIN PACK 510 (Vertical 3-Step Flow: Visit -> Register -> Financial Aid)
+         JOIN PACK 510 (Registration, Uniforms & Scout Shops, Youth Safety)
          ========================================================= -->
     <section id="join" class="section" aria-labelledby="join-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Get Started</span>
-          <h2 id="join-heading" class="section-title">Join Pack 510</h2>
+          <h2 id="join-heading">Join Pack 510</h2>
           <div class="section-rule" aria-hidden="true"></div>
-          <p class="lead">
+          <p>
             Visit a Tuesday meeting to meet our leaders and Scouts. When your family is ready to participate ongoing,
-            complete your online registration in three simple steps.
+            complete online registration in three simple steps.
           </p>
         </div>
 
@@ -1621,16 +1582,18 @@
               <span class="step-connector"></span>
             </div>
             <div class="step-content">
-              <span class="step-kicker">Step 1</span>
               <h3>Visit a Meeting</h3>
               <p>
-                Families are welcome to visit a Tuesday meeting (5:30 to 6:30 p.m. at The East Bay School, 2340 Durant Ave) to meet our leaders and Scouts and try Cub Scouts before registering.
+                Come to a Tuesday meeting (5:30 to 6:30 p.m. at The East Bay School, 2340 Durant Ave) to meet our
+                leaders and Scouts and try Cub Scouts before registering.
               </p>
               <p>
-                Email our leaders to say hello and get added to <strong>families@pack510berkeley.org</strong> for meeting reminders and outing details.
+                Email our leaders to say hello and join <strong>families@pack510berkeley.org</strong> for reminders and
+                outing details.
               </p>
               <div class="step-cta">
-                <a href="mailto:leaders@pack510berkeley.org?subject=Visiting%20a%20Pack%20510%20Meeting" class="btn btn-outline-blue btn-sm">
+                <a href="mailto:leaders@pack510berkeley.org?subject=Visiting%20a%20Pack%20510%20Meeting"
+                  class="btn btn-outline-blue">
                   Email Leaders to Visit
                 </a>
               </div>
@@ -1644,23 +1607,20 @@
               <span class="step-connector"></span>
             </div>
             <div class="step-content">
-              <span class="step-kicker">Step 2</span>
               <h3>Register Online</h3>
               <p>
                 Submit your youth or adult leader application through Scouting America on our official
-                <a href="https://beascout.scouting.org/units/D6B7A4CF-0DB8-4BF8-AE3A-10EC640DDEC9" target="_blank" rel="noopener noreferrer">Pack 510 BeAScout Registration Page<span class="sr-only"> (opens in a new tab)</span></a>.
+                <a href="https://beascout.scouting.org/units/D6B7A4CF-0DB8-4BF8-AE3A-10EC640DDEC9" target="_blank"
+                  rel="noopener noreferrer">Pack 510 BeAScout Registration Page<span class="sr-only"> (opens in a new
+                    tab)</span></a>.
               </p>
               <div class="fee-box">
                 <strong>$234 per Scout</strong>
                 <span>Annual membership fee (covers national and council registration)</span>
               </div>
               <div class="step-cta">
-                <a
-                  href="https://beascout.scouting.org/units/D6B7A4CF-0DB8-4BF8-AE3A-10EC640DDEC9"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-blue"
-                >
+                <a href="https://beascout.scouting.org/units/D6B7A4CF-0DB8-4BF8-AE3A-10EC640DDEC9" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-blue">
                   Register via BeAScout &rarr;<span class="sr-only"> (opens in a new tab)</span>
                 </a>
               </div>
@@ -1674,27 +1634,26 @@
               <span class="step-connector"></span>
             </div>
             <div class="step-content">
-              <span class="step-kicker">Step 3</span>
               <h3>Financial Aid (Scouterships)</h3>
               <p>
-                Golden Gate Area Council offers membership support for families who need financial aid, especially when registering multiple Scouts.
+                Golden Gate Area Council offers membership support for families who need financial aid, especially when
+                registering multiple Scouts.
               </p>
               <p>
                 Apply via the
-                <a href="https://airtable.com/appqEmIfPw4ghkA5G/pagzsTjkwdHLBqAtp/form" target="_blank" rel="noopener noreferrer">GGAC Membership Support Form<span class="sr-only"> (opens in a new tab)</span></a>,
+                <a href="https://airtable.com/appqEmIfPw4ghkA5G/pagzsTjkwdHLBqAtp/form" target="_blank"
+                  rel="noopener noreferrer">GGAC Membership Support Form<span class="sr-only"> (opens in a new
+                    tab)</span></a>,
                 then forward your approval code to District Executive Alyssa Padia at
                 <a href="mailto:Alyssa.Padia@scouting.org">Alyssa.Padia@scouting.org</a>
                 (<a href="tel:+19256746129">925-674-6129</a>).
               </p>
               <div class="step-cta">
-                <a
-                  href="https://airtable.com/appqEmIfPw4ghkA5G/pagzsTjkwdHLBqAtp/form"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-outline-blue btn-sm"
-                >
+                <a href="https://airtable.com/appqEmIfPw4ghkA5G/pagzsTjkwdHLBqAtp/form" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-outline-blue">
                   Apply for Financial Aid
-                  <svg class="ext-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg class="ext-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M6 3h7v7M13 3L6 10" />
                   </svg><span class="sr-only"> (opens in a new tab)</span>
                 </a>
@@ -1702,111 +1661,135 @@
             </div>
           </li>
         </ol>
-      </div>
-    </section>
 
-    <!-- =========================================================
-         UNIFORMS, HANDBOOKS & YOUTH SAFETY (Vertical Editorial Stack)
-         ========================================================= -->
-    <section id="resources" class="section section-alt" aria-labelledby="resources-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Family Resources</span>
-          <h2 id="resources-heading" class="section-title">Uniforms, Handbooks &amp; Youth Safety</h2>
-          <div class="section-rule" aria-hidden="true"></div>
-          <p class="lead">
-            Everything new and returning Pack 510 families need to gear up for meetings and keep Scouting safe and welcoming for every child.
-          </p>
-        </div>
-
-        <div class="resource-stack">
-          <!-- Uniforms & Handbooks Card -->
-          <article id="uniforms" class="resource-card">
+        <!-- Uniforms & Handbooks Subsection -->
+        <div id="uniforms" class="subsection">
+          <article class="resource-card">
             <div class="resource-head">
-              <img src="assets/icon-uniform.svg" alt="" width="46" height="46" class="detail-icon" aria-hidden="true" />
+              <img src="assets/icon-uniform.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
               <h3>Uniforms &amp; Handbooks</h3>
             </div>
 
-            <div class="grade-list">
+            <div class="grade-grid">
               <div class="grade-item">
-                <strong>Grades K to 4</strong>
-                Blue Field Uniform (&ldquo;Class A&rdquo;) shirt &amp; neckerchief
+                <span class="grade-label">Grades K to 4</span>
+                Blue Field Uniform (&ldquo;Class A&rdquo;) shirt and neckerchief
               </div>
               <div class="grade-item">
-                <strong>5th Grade (Arrow of Light)</strong>
+                <span class="grade-label">5th Grade (Arrow of Light)</span>
                 Tan Field Uniform shirt
               </div>
             </div>
 
             <p>
-              <strong>Sizing Tip:</strong> Buy the shirt slightly large so it lasts multiple years. Uniforms and handbooks are available at:
+              <strong>Sizing Tip:</strong> Buy the shirt slightly large so it lasts multiple years. Uniforms and
+              handbooks are available locally and online:
             </p>
 
-            <ul class="shop-list">
-              <li>
+            <ul class="shop-grid">
+              <li class="shop-card">
+                <span class="shop-name">Piedmont Council Scout Store (#042)</span>
+                <p class="shop-meta">10 Highland Way (Piedmont Community Church campus), Piedmont, CA 94611</p>
+                <p class="shop-meta">
+                  <a href="tel:+15105474493">510-547-4493</a> &middot; Open Mon to Fri, 9:00 a.m. to 5:00 p.m.
+                </p>
+                <p class="shop-meta">
+                  <a href="https://piedmontscouting.org/" target="_blank"
+                    rel="noopener noreferrer">piedmontscouting.org<svg class="ext-icon" viewBox="0 0 16 16" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M6 3h7v7M13 3L6 10" />
+                    </svg><span class="sr-only"> (opens in a new tab)</span></a>
+                </p>
+              </li>
+
+              <li class="shop-card">
                 <span class="shop-name">Pleasant Hill Scout Shop</span>
-                508 Contra Costa Blvd., Ste. K2, Pleasant Hill, CA 94523<br />
-                <span class="shop-meta">
-                  <a href="tel:+19256748500">925-674-8500</a> &bull; Mon to Fri 10am to 6pm; Sat 10:30am to 3pm
-                </span>
+                <p class="shop-meta">508 Contra Costa Blvd., Ste. K2, Pleasant Hill, CA 94523</p>
+                <p class="shop-meta">
+                  <a href="tel:+19256748500">925-674-8500</a> &middot; Mon to Fri 10:00 a.m. to 6:00 p.m.; Sat 10:30
+                  a.m. to 3:00 p.m.
+                </p>
               </li>
-              <li>
+
+              <li class="shop-card">
                 <span class="shop-name">Marin Council Scout Shop</span>
-                225 West End Ave, San Rafael, CA 94915<br />
-                <span class="shop-meta">
-                  <a href="tel:+14154541081">415-454-1081</a> &bull; Mon to Fri 9:30am to 4:30pm
-                </span>
+                <p class="shop-meta">225 West End Ave, San Rafael, CA 94915</p>
+                <p class="shop-meta">
+                  <a href="tel:+14154541081">415-454-1081</a> &middot; Mon to Fri 9:30 a.m. to 4:30 p.m.
+                </p>
               </li>
-              <li>
+
+              <li class="shop-card">
                 <span class="shop-name">Online Scout Shop</span>
-                <a href="https://scoutshop.goldengatescouting.org" target="_blank" rel="noopener noreferrer">scoutshop.goldengatescouting.org<svg class="ext-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3L6 10" /></svg><span class="sr-only"> (opens in a new tab)</span></a>
+                <p class="shop-meta">Golden Gate Area Council official online store for uniforms and handbooks.</p>
+                <p class="shop-meta">
+                  <a href="https://scoutshop.goldengatescouting.org" target="_blank"
+                    rel="noopener noreferrer">scoutshop.goldengatescouting.org<svg class="ext-icon" viewBox="0 0 16 16"
+                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M6 3h7v7M13 3L6 10" />
+                    </svg><span class="sr-only"> (opens in a new tab)</span></a>
+                </p>
               </li>
             </ul>
           </article>
+        </div>
 
-          <!-- Youth Safety & Adult Volunteers Card -->
-          <article id="safety" class="resource-card">
+        <!-- Youth Safety & Adult Volunteers Subsection -->
+        <div id="safety" class="subsection">
+          <article class="resource-card">
             <div class="resource-head">
-              <img src="assets/icon-safety.svg" alt="" width="46" height="46" class="detail-icon" aria-hidden="true" />
+              <img src="assets/icon-safety.svg" alt="" width="44" height="44" class="card-icon" aria-hidden="true" />
               <h3>Youth Safety &amp; Adult Volunteers</h3>
             </div>
 
             <p>
               Safety is Scouting&rsquo;s top priority. Every year, parents review
-              <a href="https://www.scouting.org/training/youth/parents-guides/" target="_blank" rel="noopener noreferrer">How to Protect Your Children From Child Abuse: A Parent&rsquo;s Guide<span class="sr-only"> (opens in a new tab)</span></a>
+              <a href="https://www.scouting.org/training/youth/parents-guides/" target="_blank"
+                rel="noopener noreferrer">How to Protect Your Children From Child Abuse: A Parent&rsquo;s Guide<span
+                  class="sr-only"> (opens in a new tab)</span></a>
               with their child at home.
             </p>
 
             <p>
-              Pack 510 is powered by parent volunteers. All registered adult leaders complete:
+              Pack 510 is powered by parent volunteers who help shape our meetings and outings. All registered adult
+              leaders complete:
             </p>
 
             <ul class="safety-list">
               <li>
-                <svg class="check-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg class="check-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <circle cx="10" cy="10" r="8" />
                   <path d="M6.8 10.2l2.1 2.1 4.3-4.6" />
                 </svg>
                 <span>
                   Annual <strong>Safeguarding Youth Training (SYT)</strong> at
-                  <a href="https://my.scouting.org" target="_blank" rel="noopener noreferrer">my.scouting.org<span class="sr-only"> (opens in a new tab)</span></a>
+                  <a href="https://my.scouting.org" target="_blank" rel="noopener noreferrer">my.scouting.org<span
+                      class="sr-only"> (opens in a new tab)</span></a>
                 </span>
               </li>
               <li>
-                <svg class="check-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg class="check-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <circle cx="10" cy="10" r="8" />
                   <path d="M6.8 10.2l2.1 2.1 4.3-4.6" />
                 </svg>
                 <span>
                   <strong>California AB 506</strong> mandated reporter training and Live Scan fingerprinting via
-                  <a href="https://californiascouting.org/background-check-info" target="_blank" rel="noopener noreferrer">californiascouting.org/background-check-info<span class="sr-only"> (opens in a new tab)</span></a>
+                  <a href="https://californiascouting.org/background-check-info" target="_blank"
+                    rel="noopener noreferrer">californiascouting.org/background-check-info<span class="sr-only"> (opens
+                      in a new tab)</span></a>
                 </span>
               </li>
             </ul>
 
             <div class="volunteer-banner">
-              <strong>Interested in helping out?</strong> Email our adult leaders at
-              <a href="mailto:leaders@pack510berkeley.org">leaders@pack510berkeley.org</a>.
+              <p>
+                <strong>Interested in helping shape Pack 510?</strong> Email our adult leaders at
+                <a href="mailto:leaders@pack510berkeley.org">leaders@pack510berkeley.org</a>.
+              </p>
             </div>
           </article>
         </div>
@@ -1820,19 +1803,12 @@
        ========================================================= -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <img
-        src="assets/pack510-badge-112.png"
-        alt=""
-        width="56"
-        height="56"
-        loading="lazy"
-        decoding="async"
-        class="footer-badge"
-        aria-hidden="true"
-      />
+      <img src="assets/pack510-badge-112.png" alt="" width="56" height="56" loading="lazy" decoding="async"
+        class="footer-badge" aria-hidden="true" />
       <div>
         <div class="footer-title">Cub Scout Pack 510, Berkeley, California</div>
-        <div class="footer-sub">Golden Gate Area Council &bull; Herms District &bull; Scouting America</div>
+        <div class="footer-sub">Golden Gate Area Council &middot; Herms District &middot; Est. 2026 &middot; Scouting
+          America</div>
       </div>
 
       <nav aria-label="Footer navigation">
@@ -1841,7 +1817,7 @@
           <li><a href="#about">About</a></li>
           <li><a href="#calendar">Calendar</a></li>
           <li><a href="#join">Join Pack 510</a></li>
-          <li><a href="#resources">Uniforms &amp; Safety</a></li>
+          <li><a href="#uniforms">Uniforms &amp; Safety</a></li>
         </ul>
       </nav>
 
@@ -1894,4 +1870,5 @@
   </script>
 
 </body>
+
 </html>

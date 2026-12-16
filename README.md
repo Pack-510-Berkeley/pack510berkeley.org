@@ -1,6 +1,6 @@
 # Cub Scout Pack 510, Berkeley, California (`pack510berkeley.org`)
 
-Official static website for **Cub Scout Pack 510** in Berkeley, California (Golden Gate Area Council, Herms District, Scouting America).
+Official static website for **Cub Scout Pack 510** in Berkeley, California (Golden Gate Area Council, Herms District, Est. 2026, Scouting America).
 
 Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1 AA accessible** single-page static site deployed directly via **Cloudflare Workers Static Assets** (`wrangler.jsonc`).
 
@@ -13,7 +13,8 @@ Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1
 ├── index.html          # Single-page website (semantic HTML5, embedded CSS, minimal mobile nav JS, SEO/OG/JSON-LD)
 ├── wrangler.jsonc      # Cloudflare Workers Static Assets config (serves ".")
 ├── .assetsignore       # Excludes repo/config/local files from public web hosting
-├── robots.txt          # Search engine indexing rules
+├── robots.txt          # Search engine indexing rules & sitemap pointer
+├── sitemap.xml         # XML sitemap for Google Search Console
 ├── llms.txt            # AI crawler / LLM discovery summary (llmstxt.org standard)
 ├── README.md           # Context, editing guide, and agent instructions (this file)
 └── assets/
@@ -24,9 +25,9 @@ Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1
     ├── favicon-48x48.png                                 # High-DPI / search favicon (48x48, ~5.6 KB)
     ├── apple-touch-icon.png                              # iOS home-screen icon (180x180 on solid #003F87, ~37 KB)
     ├── east-bay-hills.svg                                # Custom layered East Bay hills hero horizon divider
-    ├── icon-calendar.svg                                 # "When We Meet" row icon
-    ├── icon-location.svg                                 # "Where We Meet" row icon
-    ├── icon-hiking.svg                                   # "What We Do" row icon
+    ├── icon-calendar.svg                                 # "Active Community Service" pillar icon
+    ├── icon-location.svg                                 # "New Berkeley Communities" pillar icon
+    ├── icon-hiking.svg                                   # "East Bay Outdoors" pillar icon
     ├── icon-mail.svg                                     # "Contact & Pack Updates" callout icon
     ├── icon-uniform.svg                                  # "Uniforms & Handbooks" card icon
     └── icon-safety.svg                                   # "Youth Safety & Adult Volunteers" card icon
@@ -38,14 +39,16 @@ Built as a **zero-build, dependency-free, vertical-first, mobile-first, WCAG 2.1
 
 ### Architecture & Deployment
 - **Zero-build static site:** Keep all markup, styles, and minimal progressive-enhancement JavaScript cleanly organized in `index.html`. Do **not** introduce React, Vite, Tailwind build pipelines, or `npm` dependencies. The site must remain directly editable in GitHub's web editor and deploy automatically to Cloudflare Workers on push to `main`.
-- **Cloudflare deployment files:** Always preserve `wrangler.jsonc`, `.assetsignore`, `robots.txt`, and `llms.txt`. `.assetsignore` prevents `README.md`, `wrangler.jsonc`, and dotfiles from being served publicly while allowing `index.html`, `robots.txt`, `llms.txt`, and `assets/`.
-- **Stable anchor IDs:** Preserve `#home`, `#calendar`, and `#join` (plus `#about`, `#resources`, `#uniforms`, and `#safety`) so external links and bookmarks never break.
+- **Cloudflare deployment files:** Always preserve `wrangler.jsonc`, `.assetsignore`, `robots.txt`, `sitemap.xml`, and `llms.txt`. `.assetsignore` prevents `README.md`, `wrangler.jsonc`, and dotfiles from being served publicly while allowing `index.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, and `assets/`.
+- **Stable anchor IDs:** Preserve `#home`, `#calendar`, and `#join` (plus `#about`, `#uniforms`, and `#safety`) so external links and bookmarks never break.
+- **Analytics:** `index.html` includes the Google Tag Manager snippet (`GTM-WSPHMCFM`) in `<head>`.
 
 ### Brand, Design & Editorial Rules
-- **Layout philosophy:** Vertical-first, single-column editorial reading flow (`max-width: 760px` for prose/cards/stepper; `max-width: 920px` for header and calendar frame) so mobile, tablet, and desktop share one clean, calm top-to-bottom experience.
-- **No em dashes:** Never use em dashes (Unicode `U+2014` or HTML mdash entities) anywhere in titles, headings, body copy, metadata, or docs. Spell out `Berkeley, California` cleanly on its own line in the hero title.
+- **Layout & spacing system:** Mobile-first container (`max-width: 58rem` / `928px`), mathematically ratioed `8px` (`0.5rem`) spacing scale (`--space-1` through `--space-7`), flexible `repeat(auto-fit, minmax(min(100%, 260px), 1fr))` grids, `text-wrap: balance` on headings/subtitle, and `text-wrap: pretty` on body copy.
+- **No em dashes:** Never use em dashes (Unicode `U+2014` or HTML mdash entities) anywhere in titles, headings, body copy, metadata, or docs. Spell out `Berkeley, California` cleanly on its own line in the hero title, and render the council/district line (`Golden Gate Area Council · Herms District · Est. 2026`) as understated plain text (no pill or border).
 - **Official Palette:** Cub Scout Blue `#003F87`, Deep Blue `#002D62`, Cub Scout Gold `#FCD116`, Crisp White `#FFFFFF`, Soft Surface `#F8FAFC`, Slate Charcoal `#1E293B`.
-- **Typography:** `Montserrat` (700/800) for headings and UI buttons; `Inter` (400/500/600/700) for body copy (loaded from Google Fonts with `display=swap`).
+- **Strict Typography (2 Fonts, 5 Treatments):** Load strictly `Montserrat` (700/800) and `Inter` (400/500/600) with `Arial, sans-serif` fallback. Use only the five CSS tokens: `--text-display` (`h1`), `--text-section` (`h2` and hero location), `--text-sub` (`h3` and hero subtitle), `--text-body` (`p`/`li`, `max-width: 62ch`), and `--text-meta` (nav, buttons, council line, store details, footer).
+- **Calendar clarity:** Keep the embedded Pack 510 Google Calendar clean without a separate "Open in New Tab" button so it is never confused with the Golden Gate Area Council calendar (`scoutingevent.com/023`).
 - **Official Insignia Handling:** Never stretch, recolor, crop, or modify the official Scouting America insignia inside `assets/pack510_workspace_banner_640x264_transparent.png` or `assets/pack510_avatar_2000px.png`.
   - Note: Despite its filename, `pack510_workspace_banner_640x264_transparent.png` has an opaque `#003F87` background. Keep `.site-header` set to `#003F87` so the banner integrates seamlessly.
   - Note: `pack510_avatar_2000px.png` (~2.9 MB) is the high-resolution master (edge-defringed and anti-aliased along the outer navy rim with all interior insignia untouched). Use the lightweight exports (`favicon-32x32.png`, `favicon-48x48.png`, `apple-touch-icon.png`, and `pack510-badge-112.png`) in `index.html` to keep initial page load fast.
@@ -90,12 +93,13 @@ Open `http://127.0.0.1:8765/` and verify:
 
 ## Next Steps / Maintenance Checklist
 
-- [ ] **Deploy to `main`:** Commit and push `index.html`, `.assetsignore`, `README.md`, and the updated files in `assets/` to `main`, then verify the live Cloudflare Workers deployment at `https://pack510berkeley.org/`.
+- [ ] **Deploy to `main`:** Commit and push `index.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `.assetsignore`, `README.md`, and `assets/` to `main`, then verify the live Cloudflare Workers deployment at `https://pack510berkeley.org/`.
+- [ ] **Submit Sitemap & Verify Tag:** Submit `https://pack510berkeley.org/sitemap.xml` in Google Search Console, verify `https://pack510berkeley.org/llms.txt` loads publicly, and confirm `GTM-WSPHMCFM` fires events in Tag Assistant / GA4 Realtime.
 - [ ] **Verify Social Link Previews:** Test sharing `https://pack510berkeley.org/` in iMessage, Slack, or Facebook/Open Graph debugger to confirm the title, description, and banner preview render cleanly.
-- [ ] **Annual Program-Year Review (Late Summer / Fall):** Double-check the annual Scouting America membership fee (`$234`), GGAC Membership Support form URL & District Executive contact, Scout Shop hours, and meeting time/location at The East Bay School.
+- [ ] **Annual Program-Year Review (Late Summer / Fall):** Double-check the annual Scouting America membership fee (`$234`), GGAC Membership Support form URL & District Executive contact, Scout Shop hours (Piedmont, Pleasant Hill, Marin Council, Online), and meeting time/location at The East Bay School.
 - [ ] **Optional Future Enhancements:**
   - Add a lightweight `1200x630` PNG social share card (`assets/og-card.png`) if a higher-resolution Open Graph image than the `640x264` banner is desired.
-  - Add a simple `sitemap.xml` alongside `robots.txt` if multi-page expansion is ever needed.
+  - Add any future subpages to `sitemap.xml` and `llms.txt` if the site expands beyond a single page.
 
 ---
 
